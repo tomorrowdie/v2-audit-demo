@@ -1,0 +1,194 @@
+{
+  "timestamp": "2025-11-30T22:05:22.566236",
+  "summary": {
+    "total_risks": 18,
+    "critical_count": 15,
+    "warning_count": 0,
+    "source_doc_size": 773,
+    "target_doc_size": 2431,
+    "source_sections": 2,
+    "target_sections": 2
+  },
+  "risk_items": [
+    {
+      "risk_level": "CRITICAL",
+      "category": "Factual Error",
+      "source_section": "Document A",
+      "source_text": "（股份代號： 333 ）",
+      "target_text": "(Stock Code: 3333)",
+      "error_description": "The stock code in the target text is incorrect. It should be 333, not 3333.",
+      "correction_needed": "Change \"3333\" to \"333\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Factual Error",
+      "source_section": "Document A",
+      "source_text": "《香港聯合交易所有限公司證券上市規則》第 13.10 條",
+      "target_text": "Rule 13.09 of the Rules Governing the Listing of Securities o n The Stock Exchange of Hong Kong Limited.",
+      "error_description": "The rule number cited in the target text is incorrect. It should be 13.10, not 13.09.",
+      "correction_needed": "Change \"Rule 13.09\" to \"Rule 13.10\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "MINOR",
+      "category": "Typo",
+      "source_section": "Document A",
+      "source_text": "恒大地產集團有限公司（ 連同其附屬公司「恒大地產」）",
+      "target_text": "恒大地產集團有限公司(Hengda Real Estate Group Company Limite d*)(together with its subsidiaries, ‘‘Hengda Real Estate ’’)",
+      "error_description": "There is a typo in \"Limite d*\". It should be \"Limited\". The asterisk is also not present in the source.",
+      "correction_needed": "Change \"Limite d*\" to \"Limited\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Factual Error",
+      "source_section": "Document A",
+      "source_text": "1,602件",
+      "target_text": "1,601 pending litigation cases",
+      "error_description": "The number of pending litigation cases is incorrect in the target text. It should be 1,602, not 1,601.",
+      "correction_needed": "Change \"1,601\" to \"1,602\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Translation / Factual Error",
+      "source_section": "Document A",
+      "source_text": "標的金額總額累計約港幣 3,829.3億 元",
+      "target_text": "the total amount involved was approximately RMB382.94 billion.",
+      "error_description": "The currency for the total amount involved in material litigation is incorrect (RMB instead of HKD). The value is also slightly different (382.94 vs 382.93).",
+      "correction_needed": "Change \"RMB382.94 billion\" to \"HKD382.93 billion\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Translation / Factual Error",
+      "source_section": "Document A",
+      "source_text": "恒大地產逾期商票累計約港幣 3,454.18 元",
+      "target_text": "Hengda Real Estate ’s overdue commercial bills amounted to appr oximately RMB245.418 billion.",
+      "error_description": "The amount and currency for overdue commercial bills are incorrect. The source states approximately HKD 3,454.18, while the target states approximately RMB245.418 billion. This is a significant factual and translation error.",
+      "correction_needed": "Change \"RMB245.418 billion\" to \"HKD3,454.18\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Factual Error",
+      "source_section": "Document A",
+      "source_text": "二零二 三年三月二十一日",
+      "target_text": "21 March 2022",
+      "error_description": "The year for the suspension date is incorrect. The source states 2023, while the target states 2022.",
+      "correction_needed": "Change \"2022\" to \"2023\".",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "MINOR",
+      "category": "Translation",
+      "source_section": "Document A",
+      "source_text": "非執行董事為梁森林先生",
+      "target_text": "the non-executive d irector is Mr. Liang Senlin",
+      "error_description": "Typographical error in the target text. 'd irector' should be 'director'.",
+      "correction_needed": "Change 'd irector' to 'director'.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "MINOR",
+      "category": "Translation",
+      "source_section": "Document A",
+      "source_text": "獨立非執行董事為周承炎先生、何琦先生及謝紅希女士",
+      "target_text": "and the inde pendent non-executive directors are Mr. Chau Shing Yim, David, Mr. He Qi and Ms. Xie Hongxi.",
+      "error_description": "Typographical error in the target text. 'inde pendent' should be 'independent'.",
+      "correction_needed": "Change 'inde pendent' to 'independent'.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "333",
+      "target_text": "{'3333'}",
+      "error_description": "Stock code mismatch: 333 not found in target",
+      "correction_needed": "Should be: 333",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 6月 30日",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 6月 30日 not found in target",
+      "correction_needed": "Should be: 2023 年 6月 30日",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 6月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 6月末 not found in target",
+      "correction_needed": "Should be: 2023 年 6月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 5月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 5月末 not found in target",
+      "correction_needed": "Should be: 2023 年 5月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 3月 21日",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 3月 21日 not found in target",
+      "correction_needed": "Should be: 2023 年 3月 21日",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2024 年 6月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2024 年 6月末 not found in target",
+      "correction_needed": "Should be: 2024 年 6月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule 13.10",
+      "target_text": "{'Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)', 'Rule 13.09'}",
+      "error_description": "Rule number mismatch: 13.10 not found in target",
+      "correction_needed": "Should be: 13.10",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule 571",
+      "target_text": "{'Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)', 'Rule 13.09'}",
+      "error_description": "Rule number mismatch: 571 not found in target",
+      "correction_needed": "Should be: 571",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule XIVA",
+      "target_text": "{'Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)', 'Rule 13.09'}",
+      "error_description": "Rule number mismatch: XIVA not found in target",
+      "correction_needed": "Should be: XIVA",
+      "confidence": "HIGH"
+    }
+  ]
+}

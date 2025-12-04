@@ -1,0 +1,304 @@
+{
+  "timestamp": "2025-11-29T22:08:36.950671",
+  "summary": {
+    "total_risks": 29,
+    "critical_count": 27,
+    "warning_count": 2,
+    "source_doc_size": 35567,
+    "target_doc_size": 45149,
+    "source_sections": 1,
+    "target_sections": 1
+  },
+  "risk_items": [
+    {
+      "risk_level": "CRITICAL",
+      "category": "Date",
+      "source_section": "Document A",
+      "source_text": "2024 Annual Report",
+      "target_text": "2023 Annual Report",
+      "error_description": "The report year is incorrect. The target document is labeled as a 2023 report, while the source is the 2024 report. This is a fundamental error that misrepresents the entire document.",
+      "correction_needed": "The report year should be corrected to 2024.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "INDEPENDENT NON-EXECUTIVE DIRECTORS\n...Graeme Allan JACK (2), BCom, CA(ANZ), FCPA...",
+      "target_text": "(Director is missing from the list)",
+      "error_description": "An Independent Non-Executive Director, Graeme Allan JACK, is completely missing from the Board of Directors list in the target document.",
+      "correction_needed": "Add 'Graeme Allan JACK, BCom, CA(ANZ), FCPA' to the list of Independent Non-Executive Directors, along with the corresponding note about his appointment.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "(No mention of these individuals as directors)",
+      "target_text": "LEE Wai Mun, Rose (6), JP, DSSc (Hon)\nWONG Yick-ming, Rosanna, PhD, DBE, JP",
+      "error_description": "The target document incorrectly lists two individuals as Independent Non-Executive Directors. Note (6) confirms Lee Wai Mun, Rose resigned in 2023 and should not be on the 2024 board. Wong Yick-ming, Rosanna is not listed in the source document at all.",
+      "correction_needed": "Remove 'LEE Wai Mun, Rose' and 'WONG Yick-ming, Rosanna' from the Board of Directors list.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "AUDIT COMMITTEE\nWONG Kwai Lam (Chairman)\nCHOW Ching Yee, Cynthia\nGraeme Allan JACK (2)\nPaul Joseph TIGHE\nTSIM Sin Ling, Ruth",
+      "target_text": "AUDIT COMMITTEE\nWONG Kwai Lam (Chairman)\nCHOW Ching Yee, Cynthia (5)\nLEE Wai Mun, Rose (6)\nPaul Joseph TIGHE\nTSIM Sin Ling, Ruth (7)",
+      "error_description": "The composition of the Audit Committee is incorrect. The target document omits the appointed member 'Graeme Allan JACK' and includes 'LEE Wai Mun, Rose', who resigned in the prior year.",
+      "correction_needed": "The Audit Committee members should be: WONG Kwai Lam (Chairman), CHOW Ching Yee, Cynthia, Graeme Allan JACK, Paul Joseph TIGHE, TSIM Sin Ling, Ruth.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "NOMINATION COMMITTEE\nPaul Joseph TIGHE (Chairman)",
+      "target_text": "NOMINATION COMMITTEE\nWONG Yick-ming, Rosanna (Chairperson)",
+      "error_description": "The Chairman of the Nomination Committee is incorrect. The target lists 'WONG Yick-ming, Rosanna', who is not a director according to the source document, instead of the correct Chairman, 'Paul Joseph TIGHE'.",
+      "correction_needed": "The Chairman of the Nomination Committee should be 'Paul Joseph TIGHE'.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "REMUNERATION COMMITTEE\nWONG Kwai Lam (Chairman)\nLI Tzar Kuoi, Victor \nCHOW Ching Yee, Cynthia",
+      "target_text": "REMUNERATION COMMITTEE\nWONG Yick-ming, Rosanna (Chairperson)\nLI Tzar Kuoi, Victor\nWONG Kwai Lam",
+      "error_description": "The composition of the Remuneration Committee is incorrect. The Chairman is wrong ('WONG Yick-ming, Rosanna' instead of 'WONG Kwai Lam'), and one member is incorrect ('WONG Kwai Lam' listed as a member instead of 'CHOW Ching Yee, Cynthia').",
+      "correction_needed": "The Remuneration Committee should be: WONG Kwai Lam (Chairman), LI Tzar Kuoi, Victor, CHOW Ching Yee, Cynthia.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "George Colin MAGNUS (1), OBE, BBS, MA\nNotes: (1) Retired as Non-executive Director and appointed as Special Advisor to the Board with effect from 21 March 2025",
+      "target_text": "George Colin MAGNUS, OBE, BBS, MA\n(Note is missing)",
+      "error_description": "The target document omits a critical note regarding the future retirement of Non-executive Director George Colin MAGNUS. This is material information for shareholders.",
+      "correction_needed": "Add the note: '(1) Retired as Non-executive Director and appointed as Special Advisor to the Board with effect from 21 March 2025' and the corresponding reference '(1)' next to his name.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "In 2024, the division handled a total throughput of 87.5 million twenty-foot equivalent units (“TEU”).",
+      "target_text": "In 2023, the division handled a total throughput of 82.1 million twenty-foot equivalent units (“TEU”).",
+      "error_description": "The port throughput data is incorrect. The target document reports figures for the wrong year (2023 vs 2024) and the wrong amount (82.1 million vs 87.5 million TEU). This is a significant misstatement of operational performance.",
+      "correction_needed": "The text should state: 'In 2024, the division handled a total throughput of 87.5 million twenty-foot equivalent units (“TEU”).'",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Count/Quantity",
+      "source_section": "Document A",
+      "source_text": "The Group’s retail division is the world’s largest international health and beauty retailer, with over 16,900 stores in 30 markets worldwide.",
+      "target_text": "The Group’s retail division is the world’s largest international health and beauty retailer, with over 16,400 stores in 28 markets worldwide.",
+      "error_description": "The key statistics for the retail division are incorrect. The number of stores (16,400 vs 16,900) and markets (28 vs 30) are understated in the target document.",
+      "correction_needed": "The text should state 'over 16,900 stores in 30 markets worldwide.'",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "52 Group Capital Resources and Liquidity",
+      "target_text": "58 Group Capital Resources and Liquidity",
+      "error_description": "The page numbers in the Table of Contents are incorrect and do not match the source document. This makes the document difficult to navigate and indicates a potential pagination issue throughout the entire report.",
+      "correction_needed": "All page numbers in the Table of Contents must be verified and corrected to match the final document layout. For this specific entry, it should be page 52.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Count/Quantity",
+      "source_section": "Document A",
+      "source_text": "the Group’s ports division holds interests in 53 ports comprising 295 operational berths in 24 countries.",
+      "target_text": "the Group’s ports division holds interests in 53 ports comprising 293 operational berths in 24 countries",
+      "error_description": "The number of operational berths for the ports division is incorrect. The target document states 293, while the source states 295.",
+      "correction_needed": "The number of operational berths should be corrected to 295.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "CK Life Sciences",
+      "target_text": "{'CK Hutchison Holdings Limited', 'CK Infrastructure Holdings Limited (CKI)'}",
+      "error_description": "Stock code mismatch: CK Life Sciences not found in target",
+      "correction_needed": "Should be: CK Life Sciences",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "HPH Trust",
+      "target_text": "{'CK Hutchison Holdings Limited', 'CK Infrastructure Holdings Limited (CKI)'}",
+      "error_description": "Stock code mismatch: HPH Trust not found in target",
+      "correction_needed": "Should be: HPH Trust",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "Hutchison Telecommunications Hong Kong Holdings",
+      "target_text": "{'CK Hutchison Holdings Limited', 'CK Infrastructure Holdings Limited (CKI)'}",
+      "error_description": "Stock code mismatch: Hutchison Telecommunications Hong Kong Holdings not found in target",
+      "correction_needed": "Should be: Hutchison Telecommunications Hong Kong Holdings",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "HUTCHMED",
+      "target_text": "{'CK Hutchison Holdings Limited', 'CK Infrastructure Holdings Limited (CKI)'}",
+      "error_description": "Stock code mismatch: HUTCHMED not found in target",
+      "correction_needed": "Should be: HUTCHMED",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023-2024",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 2023-2024 not found in target",
+      "correction_needed": "Should be: 2023-2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2024",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 2024 not found in target",
+      "correction_needed": "Should be: 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "12 June 2025",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 12 June 2025 not found in target",
+      "correction_needed": "Should be: 12 June 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "20 March 2025",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 20 March 2025 not found in target",
+      "correction_needed": "Should be: 20 March 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "21 March 2025",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 21 March 2025 not found in target",
+      "correction_needed": "Should be: 21 March 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "1 January 2024",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 1 January 2024 not found in target",
+      "correction_needed": "Should be: 1 January 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "13 December 2024",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 13 December 2024 not found in target",
+      "correction_needed": "Should be: 13 December 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "31 December 2024",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 31 December 2024 not found in target",
+      "correction_needed": "Should be: 31 December 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "first half of 2025",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: first half of 2025 not found in target",
+      "correction_needed": "Should be: first half of 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "28 May 2025",
+      "target_text": "{'21 March 2024', '2022', '29 May 2024', '1 April 2024', '13 June 2024', 'February 2024', '2 January 2024', '14 December 2023', '31 December 2022'}",
+      "error_description": "Date mismatch: 28 May 2025 not found in target",
+      "correction_needed": "Should be: 28 May 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Corporate Sustainability Disclosure Directive",
+      "target_text": "{'IFRS 16', 'HKAS 17', 'IAS 17', 'HKFRS 16'}",
+      "error_description": "Rule number mismatch: Corporate Sustainability Disclosure Directive not found in target",
+      "correction_needed": "Should be: Corporate Sustainability Disclosure Directive",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule International Financial Reporting Standards",
+      "target_text": "{'IFRS 16', 'HKAS 17', 'IAS 17', 'HKFRS 16'}",
+      "error_description": "Rule number mismatch: International Financial Reporting Standards not found in target",
+      "correction_needed": "Should be: International Financial Reporting Standards",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Post-IFRS 16 basis",
+      "target_text": "{'IFRS 16', 'HKAS 17', 'IAS 17', 'HKFRS 16'}",
+      "error_description": "Rule number mismatch: Post-IFRS 16 basis not found in target",
+      "correction_needed": "Should be: Post-IFRS 16 basis",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Pre-IFRS 16 basis",
+      "target_text": "{'IFRS 16', 'HKAS 17', 'IAS 17', 'HKFRS 16'}",
+      "error_description": "Rule number mismatch: Pre-IFRS 16 basis not found in target",
+      "correction_needed": "Should be: Pre-IFRS 16 basis",
+      "confidence": "HIGH"
+    }
+  ]
+}

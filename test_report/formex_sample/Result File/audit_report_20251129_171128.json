@@ -1,0 +1,194 @@
+{
+  "timestamp": "2025-11-29T20:43:51.498681",
+  "summary": {
+    "total_risks": 18,
+    "critical_count": 16,
+    "warning_count": 2,
+    "source_doc_size": 2431,
+    "target_doc_size": 773,
+    "source_sections": 2,
+    "target_sections": 2
+  },
+  "risk_items": [
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "(Stock Code: 3333)",
+      "target_text": "（股份代號： 333 ）",
+      "error_description": "The stock code is incorrect. The source lists '3333', but the target document lists '333', which is missing a digit.",
+      "correction_needed": "（股份代號： 3333 ）",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "Rule 13.09 of the Rules Governing the Listing of Securities",
+      "target_text": "《香港聯合交易所有限公司證券上市規則》第 13.10 條",
+      "error_description": "The cited regulatory rule number is incorrect. The source document cites Rule 13.09, but the target document cites Rule 13.10.",
+      "correction_needed": "《香港聯合交易所有限公司證券上市規則》第 13.09 條",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "As of the end of May 2023",
+      "target_text": "截至 2024 年 6月末",
+      "error_description": "The date for the material litigation status is incorrect. The source states 'end of May 2023', but the target states 'end of June 2024'. Both the year and month are wrong.",
+      "correction_needed": "截至 2023 年 5月末",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "a total of 1,601 pending litigation cases",
+      "target_text": "未決訴訟案件數量共計 1,602件",
+      "error_description": "The number of pending litigation cases is incorrect. The source states 1,601 cases, but the target states 1,602 cases.",
+      "correction_needed": "未決訴訟案件數量共計 1,601件",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "the total amount involved was approximately RMB382.94 billion",
+      "target_text": "標的金額總額累計約港幣 3,829.3億 元",
+      "error_description": "The currency and value for the total litigation amount are incorrect. The source states approximately RMB 382.94 billion, but the target states approximately HKD 382.93 billion (港幣 3,829.3億 元).",
+      "correction_needed": "標的金額總額累計約人民幣382.94億元",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "As of the end of May 2023, Hengda Real Estate’s unpaid debts due amounted to...",
+      "target_text": "截至 2023 年 6月末，恒大地產涉及未能清償的到期債務...",
+      "error_description": "The date for the unpaid debts is incorrect. The source states 'end of May 2023', but the target states 'end of June 2023'.",
+      "correction_needed": "截至 2023 年 5月末",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "overdue commercial bills amounted to approximately RMB245.418 billion",
+      "target_text": "逾期商票累計約港幣 3,454.18 元",
+      "error_description": "The amount and currency for overdue commercial bills are critically incorrect. The source states approximately RMB 245.418 billion, but the target states HKD 3,454.18, a value that is orders of magnitude smaller and in the wrong currency.",
+      "correction_needed": "逾期商票累計約人民幣2,454.18億元",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Other",
+      "source_section": "Document A",
+      "source_text": "as of the end of May 2023",
+      "target_text": "截至 2023 年年5月月末",
+      "error_description": "There is a typographical error in the date. The character for 'year' (年) is repeated ('年年').",
+      "correction_needed": "截至 2023 年5月月末",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "suspended since 9:00 a.m. on 21 March 2022",
+      "target_text": "由二零二 三年三月二十一日上午九時起停止買賣",
+      "error_description": "The year for the trading suspension is incorrect. The source states the suspension started in 2022, but the target states 2023 (二零二三年).",
+      "correction_needed": "由二零二二年三月二十一日上午九時起停止買賣",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "China Evergrande Group",
+      "target_text": "國恒大集糰",
+      "error_description": "The company name is incorrect. It is missing the character '中' (China) at the beginning, and the character '糰' (tuán, meaning dumpling/ball of dough) is used instead of '團' (tuán, meaning group).",
+      "correction_needed": "中國恒大集團",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Date",
+      "source_section": "Document A",
+      "source_text": "30 June 2023",
+      "target_text": "2023 年6月 月30 日",
+      "error_description": "The date contains a duplicated character '月' (month), making the date notation incorrect.",
+      "correction_needed": "2023年6月30日",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Document A",
+      "source_text": "Mr. Hui Ka Yan",
+      "target_text": "許家印先生生",
+      "error_description": "The name of the executive director, Mr. Hui Ka Yan, has a duplicated character '生' at the end.",
+      "correction_needed": "許家印先生",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Logic",
+      "source_section": "Document A",
+      "source_text": "By order of the Board",
+      "target_text": "承董事會命中",
+      "error_description": "The standard legal phrase 'By order of the Board' is '承董事會命'. The target text has an extraneous character '中', which is grammatically incorrect and not the standard phrasing.",
+      "correction_needed": "承董事會命",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "21 March 2022",
+      "target_text": "{'2023-05-31', '2024-06-30', '2023-03-21', '2023-06-30'}",
+      "error_description": "Date mismatch: 21 March 2022 not found in target",
+      "correction_needed": "Should be: 21 March 2022",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "30 June 2023",
+      "target_text": "{'2023-05-31', '2024-06-30', '2023-03-21', '2023-06-30'}",
+      "error_description": "Date mismatch: 30 June 2023 not found in target",
+      "correction_needed": "Should be: 30 June 2023",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "end of May 2023",
+      "target_text": "{'2023-05-31', '2024-06-30', '2023-03-21', '2023-06-30'}",
+      "error_description": "Date mismatch: end of May 2023 not found in target",
+      "correction_needed": "Should be: end of May 2023",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule 13.09",
+      "target_text": "{'Listing Rules 13.10', 'Securities and Futures Ordinance (Chapter 571), Part XIVA'}",
+      "error_description": "Rule number mismatch: 13.09 not found in target",
+      "correction_needed": "Should be: 13.09",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)",
+      "target_text": "{'Listing Rules 13.10', 'Securities and Futures Ordinance (Chapter 571), Part XIVA'}",
+      "error_description": "Rule number mismatch: Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong) not found in target",
+      "correction_needed": "Should be: Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)",
+      "confidence": "HIGH"
+    }
+  ]
+}

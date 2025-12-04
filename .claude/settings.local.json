@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(copy:*)",
+      "Bash(powershell:*)",
+      "Bash(streamlit run:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(python -c:*)",
+      "Bash(dir:*)",
+      "Bash(echo:*)",
+      "Bash(tree:*)",
+      "Bash(findstr:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(move:*)",
+      "Bash(del \"c:\\Users\\john\\PycharmProjects\\PythonProject\\000-Rag\\gemini_suggest.md\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

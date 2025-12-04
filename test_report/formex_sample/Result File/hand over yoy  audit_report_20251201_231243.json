@@ -1,0 +1,1244 @@
+{
+  "timestamp": "2025-12-01T23:12:43.012493",
+  "summary": {
+    "total_risks": 123,
+    "critical_count": 35,
+    "warning_count": 54,
+    "source_doc_size": 35567,
+    "target_doc_size": 45149,
+    "source_sections": 16,
+    "target_sections": 15
+  },
+  "risk_items": [
+    {
+      "risk_level": "WARNING",
+      "category": "Director Role Change",
+      "source_section": "Document A",
+      "source_text": "LI Tzar Kuoi, Victor: Group Co-Managing Director (prior to 1 April 2024)",
+      "target_text": "LI Tzar Kuoi, Victor: Chairman (ceased Group Co-Managing Director on 1 April 2024)",
+      "error_description": "LI Tzar Kuoi, Victor ceased to be Group Co-Managing Director and assumed the role of Chairman on 1 April 2024.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Director Role Change",
+      "source_section": "Document A",
+      "source_text": "FOK Kin Ning, Canning: Group Co-Managing Director (prior to 1 April 2024)",
+      "target_text": "FOK Kin Ning, Canning: Deputy Chairman (appointed Deputy Chairman and ceased Group Co-Managing Director on 1 April 2024)",
+      "error_description": "FOK Kin Ning, Canning was appointed Deputy Chairman and ceased to be Group Co-Managing Director on 1 April 2024.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Director Role Change",
+      "source_section": "Document A",
+      "source_text": "Frank John SIXT: Group Finance Director; LAI Kai Ming, Dominic: Deputy Managing Director (prior to 1 April 2024)",
+      "target_text": "Frank John SIXT: Group Co-Managing Director and Group Finance Director; LAI Kai Ming, Dominic: Group Co-Managing Director (appointed on 1 April 2024)",
+      "error_description": "Frank John SIXT and LAI Kai Ming, Dominic were appointed as Group Co-Managing Directors on 1 April 2024. Frank John SIXT now holds both Group Co-Managing Director and Group Finance Director roles, while LAI Kai Ming, Dominic's role changed to Group Co-Managing Director.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Board Appointment",
+      "source_section": "Document A",
+      "source_text": "Andrew John HUNTER: Not listed as Executive Director (prior to 1 April 2024)",
+      "target_text": "Andrew John HUNTER: Executive Director (appointed on 1 April 2024)",
+      "error_description": "Andrew John HUNTER was appointed as an Executive Director on 1 April 2024.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Board Appointment, Committee Appointment",
+      "source_section": "Document A",
+      "source_text": "CHOW Ching Yee, Cynthia: Not listed as Independent Non-Executive Director or Audit Committee member (prior to 14 December 2023)",
+      "target_text": "CHOW Ching Yee, Cynthia: Independent Non-Executive Director (appointed on 14 December 2023) and Audit Committee member",
+      "error_description": "CHOW Ching Yee, Cynthia was appointed as an Independent Non-Executive Director and to the Audit Committee on 14 December 2023.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Board Resignation, Committee Resignation",
+      "source_section": "Document A",
+      "source_text": "LEE Wai Mun, Rose: Independent Non-Executive Director and Audit Committee member (prior to 14 December 2023)",
+      "target_text": "LEE Wai Mun, Rose: Resigned as Independent Non-Executive Director and from Audit Committee on 14 December 2023",
+      "error_description": "LEE Wai Mun, Rose resigned as an Independent Non-Executive Director and from the Audit Committee on 14 December 2023.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Board Appointment, Committee Appointment",
+      "source_section": "Document A",
+      "source_text": "TSIM Sin Ling, Ruth: Not listed as Independent Non-Executive Director or Audit Committee member (prior to 2 January 2024)",
+      "target_text": "TSIM Sin Ling, Ruth: Independent Non-Executive Director (appointed on 2 January 2024) and Audit Committee member",
+      "error_description": "TSIM Sin Ling, Ruth was appointed as an Independent Non-Executive Director and to the Audit Committee on 2 January 2024.",
+      "correction_needed": "Verify against official announcements and update corporate records.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFORMATIONAL",
+      "category": "Information Presentation",
+      "source_section": "Document A",
+      "source_text": "Corporate InformationBOARD OF DIRECTORS\nEXECUTIVE DIRECTORS\nLI Tzar Kuoi, Victor, BSc, MSc, LLD (Hon)\n Grande Ufficiale dell’Ordine della Stella d’Italia\n Chairman\nFOK Kin Ning, Canning, BA, DFM, FCA (ANZ)\n Deputy Chairman\nFrank John SIXT, MA, LLL\n Group Co-Managing Director and Group Finance Director\nLAI Kai Ming, Dominic, BSc, MBA\n Group Co-Managing Director\nIP Tak Chuen, Edmond, BA, MSc\n Deputy Managing Director\nKAM Hing Lam, BSc, MBA\n Deputy Managing Director\nEdith SHIH, BSE, MA, MA, EdM, Solicitor,  FCG, HKFCG\nAndrew John HUNTER, MA, MBA, CA, CPA\nNON-EXECUTIVE DIRECTORS\nCHOW Kun Chee, Roland, LLM\nLEE Yeh Kwong, Charles, GBM, GBS, OBE, JP\nGeorge Colin MAGNUS (1), OBE, BBS, MA\nWOO Mo Fong, Susan, BSc \n (alias CHOW WOO Mo Fong, Susan)\nINDEPENDENT NON-EXECUTIVE DIRECTORS\nCHOW Ching Yee, Cynthia, BA, MBA\nGraeme Allan JACK (2), BCom, CA(ANZ), FCPA\nPhilip Lawrence KADOORIE, BSc\nLAU Yau Fun, Sophie, GBS, SBS, OBE, JP  \n (alias LEUNG LAU Yau Fun, Sophie)\nPaul Joseph TIGHE, BSc\nTSIM Sin Ling, Ruth, MBA, CPA, CGA, FCA, FCCA, FCPA\nWONG Kwai Lam, BA, PhDSENIOR ADVISOR\nLI Ka-shing, GBM, KBE, LLD (Hon), DSSc (Hon)\n Grande Ufficiale Ordine al Merito della Repubblica Italiana  \n Commandeur de la Légion d’Honneur  \n Commandeur de l’Ordre de Léopold  \n Grand Officer of the Order Vasco Nunez de Balboa\nAUDIT COMMITTEE\nWONG Kwai Lam (Chairman)\nCHOW Ching Yee, Cynthia\nGraeme Allan JACK (2)\nPaul Joseph TIGHE\nTSIM Sin Ling, Ruth\nNOMINATION COMMITTEE\nPaul Joseph TIGHE (Chairman)\nLI Tzar Kuoi, Victor \nLAU Yau Fun, Sophie\nREMUNERATION COMMITTEE\nWONG Kwai Lam (Chairman)\nLI Tzar Kuoi, Victor \nCHOW Ching Yee, Cynthia\nSUSTAINABILITY COMMITTEE\nFrank John SIXT (Chairman)\nEdith SHIH\nTSIM Sin Ling, Ruth\nCOMPANY SECRETARY\nEdith SHIH\nAUDITOR\nPricewaterhouseCoopers \n Certified Public Accountants  \n Registered Public Interest Entity Auditor\nNotes: \n(1) Retired as Non-executive Director and appointed as Special Advisor to the Board with effect from 21 March 2025\n(2) Appointed on 13 December 2024",
+      "target_text": "Corporate Information\n 1 Contents\n 2 Corporate Profile\n 4 Analyses of Core Business Segments by Geographical Location\n 5 Analyses by Core Business Segments\n 7 Key Financial Information\n 8 Business Highlights\n 10 Chairman’s Statement\n 15 Operations Review\n 58 Group Capital Resources and Liquidity\n 64 Risk Factors\n 72 Information on Directors\n 86 Information on Senior Management\n 88 Directors’ Report\n 95 Corporate Governance Report\n 127 Independent Auditor’s Report\n 132 Consolidated Income Statement\n 133 Consolidated Statement of Comprehensive Income\n 134 Consolidated Statement of Financial Position\n 136 Consolidated Statement of Changes in Equity\n 138 Consolidated Statement of Cash Flows\n 140 Notes to the Financial Statements\n 267 Principal Subsidiary and Associated Companies and Joint Ventures\n 271 Ten Year Summary\n  Information for ShareholdersPorts and Related Services 18\nRetail 24\nInfrastructure 34\nTelecommunications 38\nFinance & Investments and Others 48\nAdditional Information 52Contents\n2023 Annual Report 1",
+      "error_description": "The 'Corporate Information' section has been fundamentally restructured. In the reference, it directly provided a detailed list of the Board of Directors, Senior Advisor, Committees, Company Secretary, and Auditor. In the target, this section is replaced by a Table of Contents for a full Annual Report, requiring readers to navigate to specific pages (e.g., 'Information on Directors' on page 72, 'Corporate Governance Report' on page 95, 'Independent Auditor’s Report' on page 127) to find this detailed information. This represents a significant change in the immediate accessibility and presentation of key governance and personnel information.",
+      "correction_needed": "N/A (This is a change in reporting strategy, not an error to be corrected, but a material difference to note for stakeholders).",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFORMATIONAL",
+      "category": "Reporting Period",
+      "source_section": "Document A",
+      "source_text": "Notes: \n(1) Retired as Non-executive Director and appointed as Special Advisor to the Board with effect from 21 March 2025\n(2) Appointed on 13 December 2024",
+      "target_text": "2023 Annual Report 1",
+      "error_description": "The target document explicitly identifies itself as the '2023 Annual Report'. The reference document, by including future-dated notes (e.g., '21 March 2025', '13 December 2024'), implies it pertains to an earlier reporting period. This indicates a change in the financial reporting year being presented.",
+      "correction_needed": "N/A (This is a factual change in the reporting period of the document).",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Corporate Structure",
+      "source_section": "Document A",
+      "source_text": "Reference lists 'Ports and Related Services', 'Retail', 'Infrastructure', 'Telecommunications', 'Finance & Investments and Others' as distinct business segments within the 2024 Annual Report's table of contents.",
+      "target_text": "Target explicitly states 'Our operations consist of four core businesses – ports and related services, retail, infrastructure and telecommunications.'",
+      "error_description": "The definition of 'core businesses' has changed. 'Finance & Investments and Others' is no longer explicitly categorized as a 'core business' in the Target, indicating a potential shift in strategic focus or reclassification of operational segments.",
+      "correction_needed": "Verify the strategic rationale for reclassifying 'Finance & Investments and Others' and its impact on financial reporting, segment analysis, and resource allocation. Confirm if this segment is now considered non-core or part of other operations.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific group-level operational scale (number of countries, employees) detailed in the Reference's table of contents for the Corporate Profile section.",
+      "target_text": "Group operates in about 50 countries/markets across the world with over 300,000 employees.",
+      "error_description": "New disclosure of group-level operational scale metrics (50 countries/markets, 300,000+ employees). These are material quantitative data points that require comparison to prior year figures (if available in the full 2024 report) to assess overall growth or changes in workforce and geographic reach.",
+      "correction_needed": "Obtain prior year group-level operational scale data from the full 2024 Annual Report's Corporate Profile or equivalent section to analyze year-over-year changes.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific Ports division operational scale (number of ports, berths, countries) detailed in the Reference's table of contents for the Ports and Related Services section.",
+      "target_text": "Ports division holds interests in 53 ports comprising 293 operational berths in 24 countries, including container terminals operating in five of the 10 busiest container ports in the world.",
+      "error_description": "New disclosure of Ports division operational scale metrics (53 ports, 293 berths, 24 countries). These are material quantitative data points that require comparison to prior year figures (if available in the full 2024 report) to identify expansion or contraction of the asset base.",
+      "correction_needed": "Obtain prior year Ports division operational scale data from the full 2024 Annual Report's Ports and Related Services section to analyze changes in the asset footprint.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific 2023 Ports division throughput reported in the Reference's table of contents for the Ports and Related Services section.",
+      "target_text": "In 2023, the division handled a total throughput of 82.1 million twenty-foot equivalent units (“TEU”).",
+      "error_description": "New disclosure of 2023 Ports division throughput (82.1 million TEU). This is a key operational performance metric for the prior year that requires comparison to previous periods (e.g., 2022 throughput) to assess performance trends.",
+      "correction_needed": "Obtain 2022/2023 Ports throughput data from the full 2024 Annual Report's Operations Review or Ports and Related Services section to analyze year-over-year change and performance.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific Retail division operational scale (number of stores, markets) detailed in the Reference's table of contents for the Retail section.",
+      "target_text": "Retail division is the world’s largest international health and beauty retailer, with over 16,400 stores in 28 markets worldwide.",
+      "error_description": "New disclosure of Retail division operational scale metrics (16,400+ stores, 28 markets). These are material quantitative data points that require comparison to prior year figures (if available in the full 2024 report) to identify expansion or contraction of the retail footprint.",
+      "correction_needed": "Obtain prior year Retail division operational scale data from the full 2024 Annual Report's Retail section to analyze changes in store count and market presence.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational / Quantitative",
+      "source_section": "Document A",
+      "source_text": "The Group’s retail division is the world’s largest international health and beauty retailer, with over 16,900 stores in 30 markets worldwide. Its diverse retail portfolio comprises health and beauty products, supermarkets, consumer electronics and electrical appliances, wine and luxury perfumeries & cosmetics. It also manufactures and distributes bottled water and beverage products in Hong Kong and Mainland China.",
+      "target_text": "Retail",
+      "error_description": "Detailed description and quantitative metrics for the Retail division, including store count (over 16,900 stores) and market presence (30 markets), are missing in the target. Only the heading 'Retail' is present.",
+      "correction_needed": "Verify if the Retail division's operational details are still relevant or have been moved/removed from the current report.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Operational / Quantitative / Date",
+      "source_section": "Document A",
+      "source_text": "As the world’s leading port investor, developer and operator, the Group’s ports division holds interests in 53 ports comprising 295 operational berths in 24 countries. In 2024, the division handled a total throughput of 87.5 million twenty-foot equivalent units (“TEU”). It also engages in river trade, cruise terminal operations and ports related logistic services.",
+      "target_text": "",
+      "error_description": "The entire section detailing the Ports and Related Services division, including significant quantitative data (53 ports, 295 berths, 24 countries, 87.5 million TEU throughput) and a specific date (2024) for throughput, is completely missing from the target.",
+      "correction_needed": "Investigate the status of the Ports and Related Services division. Confirm if it's no longer a core business or if its details are reported elsewhere in the 2023 Annual Report.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational / Entity",
+      "source_section": "Document A",
+      "source_text": "infrastructure",
+      "target_text": "The Group’s infrastructure business includes its shareholding in CK Infrastructure Holdings Limited (“CKI”) and interests in six infrastructure assets that are co-owned with CKI, which is a global infrastructure company with infrastructure investments and developments in different parts of the world. The company has diversified investments in energy infrastructure, transportation infrastructure, water infrastructure, waste management, waste-to-energy, household infrastructure and infrastructure related businesses. Its investments and operations span across Hong Kong, Mainland China, the United Kingdom, Continental Europe, Australia, New Zealand, Canada and the United States.",
+      "error_description": "A detailed description of the Infrastructure division, including its structure, types of investments, geographical reach, and mention of CK Infrastructure Holdings Limited (CKI), has been added in the target. This is new, material information not present in the source beyond listing 'infrastructure' as a core business.",
+      "correction_needed": "Review the new details provided for the Infrastructure division for accuracy and completeness.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "telecommunications",
+      "target_text": "A pioneer in mobile data communication technologies, the Group’s telecommunications division is a leading global operator and innovator of converged telecommunication and digital services around the world, implementing innovative technologies in international interconnectivity.",
+      "error_description": "A detailed description of the Telecommunications division, highlighting its role as a pioneer and innovator of converged services, has been added in the target. This is new, material information not present in the source beyond listing 'telecommunications' as a core business.",
+      "correction_needed": "Review the new details provided for the Telecommunications division for accuracy and completeness.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Operational / Quantitative",
+      "source_section": "Document A",
+      "source_text": "We operate a variety of businesses in about 50 countries/markets across the world with over 300,000 employees.",
+      "target_text": "",
+      "error_description": "General group operational scale, including the number of countries/markets (about 50) and total employees (over 300,000), is missing from the target.",
+      "correction_needed": "Verify if these group-level operational metrics are reported elsewhere in the 2023 Annual Report or have been updated.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Governance / ESG",
+      "source_section": "Document A",
+      "source_text": "The Group has a strong commitment to the highest standards of corporate governance, transparency and accountability. We take environmental and social sustainability responsibilities seriously with programmes and innovations across our businesses to address related challenges.",
+      "target_text": "",
+      "error_description": "The Group's explicit statement of commitment to corporate governance, transparency, accountability, and environmental/social sustainability responsibilities is missing from the target.",
+      "correction_needed": "Confirm if the Group's stance on governance and sustainability is still the same and reported elsewhere in the 2023 Annual Report.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Date",
+      "source_section": "Document A",
+      "source_text": "2024 Annual Report",
+      "target_text": "HK$461,558 million 2023 Total Revenue\nHK$104,880 million 2023 Total EBITDA (2)\nHK$58,568 million 2023 Total EBIT (2)",
+      "error_description": "The reporting period for the detailed financial data presented has shifted from an implied 2024 (from the source's report title) to explicitly 2023 in the target.",
+      "correction_needed": "Confirm the intended reporting period for the analysis and ensure consistency.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Reporting Scope",
+      "source_section": "Document A",
+      "source_text": "A pioneer in mobile data communication technologies, the Group’s telecommunications division is a leading global operator and innovator of converged telecommunication and digital services around the world, implementing innovative technologies in international interconnectivity.\nThe Group’s infrastructure business includes its shareholding in CK Infrastructure Holdings Limited (“CKI”) and interests in six infrastructure assets that are co-owned with CKI, which is one of the world’s largest global infrastructure companies. The company has diversified investments in energy infrastructure, transportation infrastructure, water infrastructure, waste management, waste-to-energy, household infrastructure and infrastructure related businesses.",
+      "target_text": "HK$461,558 million 2023 Total Revenue\nHK$104,880 million 2023 Total EBITDA (2)\nHK$58,568 million 2023 Total EBIT (2)\n[... followed by detailed breakdowns of these figures by segment and geography]",
+      "error_description": "The target introduces specific, quantified financial performance metrics (Total Revenue, EBITDA, EBIT) and their detailed breakdowns by segment and geography, which were entirely absent in the source's purely descriptive overview of business divisions.",
+      "correction_needed": "Acknowledge the significant shift from qualitative description to comprehensive quantitative financial reporting.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Business Structure / Entity",
+      "source_section": "Document A",
+      "source_text": "Telecommunications\nInfrastructure",
+      "target_text": "Retail\nInfrastructure\nPorts & Related Services\nFinance & Investments and Others\nTelecommunications",
+      "error_description": "The target explicitly identifies 'Retail', 'Ports & Related Services', and 'Finance & Investments and Others' as core business segments with financial allocations, which were not explicitly detailed or even mentioned as separate core segments in the source's descriptive overview.",
+      "correction_needed": "Understand the updated or more granular segmentation of the Group's core businesses for financial analysis.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Geographical",
+      "source_section": "Document A",
+      "source_text": "Its investments and operations span across Hong Kong, Mainland China, the United Kingdom, Continental Europe, Australia, New Zealand, Canada and the United States.",
+      "target_text": "Europe   HK$231,679 million\nAsia, Australia & Others (1)   HK$80,214 million\nHong Kong   HK$34,411 million\nMainland China   HK$27,336 million\nCanada   HK$3,862 million\n[... and similar breakdowns for EBITDA and EBIT, including percentage allocations by segment within each geography]",
+      "error_description": "The target provides a comprehensive financial breakdown (Revenue, EBITDA, EBIT) by specific geographical regions across *all* core business segments, a level of detail and scope significantly expanded from the source's general listing of countries for only the Infrastructure business.",
+      "correction_needed": "Analyze the geographical performance based on the new, detailed financial data provided.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Disclosure",
+      "source_section": "Document A",
+      "source_text": "No specific reporting notes regarding financial basis or geographical scope.",
+      "target_text": "Note 1: Includes Panama, Mexico and the Middle East\nNote 2: Prepared under Pre-IFRS 16 basis which is set out in note 1 on page 6",
+      "error_description": "The target introduces crucial financial reporting notes, specifically clarifying the scope of 'Asia, Australia & Others' and the accounting basis (Pre-IFRS 16) used for EBITDA and EBIT. These notes are essential for accurate interpretation of the financial figures.",
+      "correction_needed": "Incorporate these notes into the understanding and analysis of the financial data to ensure correct interpretation.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Reporting Period",
+      "source_section": "Document A",
+      "source_text": "2024 Total Revenue HK$476,682 million\n2024 Total EBITDA\n2024 Total EBIT",
+      "target_text": "2023 2022 Change\nTotal Revenue 461,558 ...\nTotal EBITDA 127,309 ...\nTotal EBIT 62,770 ...",
+      "error_description": "The Reference document reports financial figures for the year 2024, while the Target document reports figures for 2023 and 2022. This creates a fundamental mismatch in reporting periods, making a direct 'Old Year vs New Year' comparison as implied by the prompt problematic. Furthermore, if 'Reference' is considered 'Old Year' and 'Target' is 'New Year', the actual years (2024 vs 2023) are chronologically reversed.",
+      "correction_needed": "Clarify the intended reporting periods for comparison. If a sequential comparison is required, ensure consistent and chronologically ordered years are provided.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Accounting Policy",
+      "source_section": "Document A",
+      "source_text": "Note 1: Prepared under Pre-IFRS 16 basis",
+      "target_text": "Post-IFRS 16 (1)",
+      "error_description": "The Reference document's financial figures are prepared under a Pre-IFRS 16 accounting basis, whereas the Target document's figures are presented Post-IFRS 16. This change in accounting standard significantly impacts the comparability of financial metrics, particularly EBITDA and EBIT, due to the reclassification of lease expenses.",
+      "correction_needed": "Adjust financial figures to a common accounting standard (either Pre- or Post-IFRS 16) for accurate and meaningful comparison, or explicitly quantify the impact of IFRS 16 on the reported metrics.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "2024 Total Revenue HK$476,682 million",
+      "target_text": "Total Revenue 461,558 (2023)",
+      "error_description": "Total Revenue decreased from HK$476,682 million (Reference 2024, Pre-IFRS 16) to HK$461,558 million (Target 2023, Post-IFRS 16). This represents a decrease of HK$15,124 million or approximately 3.17%. This comparison is significantly impacted by the different reporting periods and the change in accounting standard.",
+      "correction_needed": "Analyze the drivers for the revenue decrease, considering the different reporting periods and the potential impact of the IFRS 16 adoption on revenue recognition (if any).",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "2024 Total EBITDA Reported: HK$102,600 million",
+      "target_text": "Total EBITDA 127,309 (2023)",
+      "error_description": "Total Reported EBITDA increased significantly from HK$102,600 million (Reference 2024, Pre-IFRS 16) to HK$127,309 million (Target 2023, Post-IFRS 16). This represents an increase of HK$24,709 million or approximately 24.08%. This substantial increase is highly likely influenced by the adoption of IFRS 16 in the Target period, which typically reclassifies lease payments from operating expenses to depreciation and interest, thereby increasing EBITDA. The comparison is also impacted by the different reporting periods.",
+      "correction_needed": "Reconcile EBITDA figures to a common accounting standard (Pre- or Post-IFRS 16) for a meaningful comparison. Investigate underlying operational drivers for any actual performance changes.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "2024 Total EBITDA Underlying: HK$106,340 million",
+      "target_text": "Total EBITDA - Underlying 127,309 (2023)",
+      "error_description": "Total Underlying EBITDA increased from HK$106,340 million (Reference 2024, Pre-IFRS 16) to HK$127,309 million (Target 2023, Post-IFRS 16). This represents an increase of HK$20,969 million or approximately 19.72%. Similar to reported EBITDA, this increase is likely influenced by the adoption of IFRS 16 in the Target period and the different reporting periods.",
+      "correction_needed": "Reconcile underlying EBITDA figures to a common accounting standard for a meaningful comparison. Investigate underlying operational drivers.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "2024 Total EBIT Reported: HK$54,431 million",
+      "target_text": "Total EBIT 62,770 (2023)",
+      "error_description": "Total Reported EBIT increased from HK$54,431 million (Reference 2024, Pre-IFRS 16) to HK$62,770 million (Target 2023, Post-IFRS 16). This represents an increase of HK$8,339 million or approximately 15.32%. This comparison is impacted by the different reporting periods and the change in accounting standard.",
+      "correction_needed": "Reconcile EBIT figures to a common accounting standard for a meaningful comparison. Investigate underlying operational drivers.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "2024 Total EBIT Underlying: HK$58,171 million",
+      "target_text": "Total EBIT - Underlying 62,770 (2023)",
+      "error_description": "Total Underlying EBIT increased from HK$58,171 million (Reference 2024, Pre-IFRS 16) to HK$62,770 million (Target 2023, Post-IFRS 16). This represents an increase of HK$4,599 million or approximately 7.91%. This comparison is impacted by the different reporting periods and the change in accounting standard.",
+      "correction_needed": "Reconcile underlying EBIT figures to a common accounting standard for a meaningful comparison. Investigate underlying operational drivers.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Reporting Structure",
+      "source_section": "Document A",
+      "source_text": "Analyses of Core Business Segments by Geographical Location",
+      "target_text": "Analyses by Core Business Segments",
+      "error_description": "The Reference document provides financial breakdowns (Revenue, EBITDA, EBIT) primarily by geographical location for 2024. In contrast, the Target document provides a detailed P&L breakdown by core business segments for 2023 and 2022. This difference in reporting focus and granularity makes direct comparison of segment-level or geographical performance challenging.",
+      "correction_needed": "Request consistent reporting breakdowns (either geographical or by business segment) across both periods for a more direct and comprehensive comparison of performance drivers.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Accounting Policy",
+      "source_section": "Document A",
+      "source_text": "Post-IFRS 16 (1)Post-IFRS 16 (1)(2)",
+      "target_text": "Pre-IFRS 16 (1)Pre-IFRS 16 (1)Local currencies",
+      "error_description": "The reporting basis has fundamentally changed from Post-IFRS 16 (International Financial Reporting Standard 16) in the reference document to Pre-IFRS 16 (International Accounting Standard 17) in the target document. This is a critical change affecting the recognition, measurement, presentation, and disclosure of leases, significantly impacting key financial metrics such as EBITDA, EBIT, and interest expenses.",
+      "correction_needed": "Acknowledge the change in accounting standards. When comparing financial performance, ensure adjustments are made or the impact of IFRS 16 is understood to maintain comparability. The target document's Note 1 explicitly states the Pre-IFRS 16 basis is used to better reflect management's view of underlying operational performance.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Reporting Scope",
+      "source_section": "Document A",
+      "source_text": "2024 2023 Change",
+      "target_text": "2023 2022 Change change",
+      "error_description": "The primary reporting periods covered by the documents differ. The reference document focuses on 2024 vs 2023, while the target document focuses on 2023 vs 2022. This means the 'new year' document actually presents financial data for an earlier period than the 'old year' document, making direct period-over-period comparison across the documents challenging.",
+      "correction_needed": "Be mindful that the documents cover different primary reporting periods. When comparing, ensure that the specific years being analyzed are clearly identified and that any comparisons of the common year (2023) account for the differing accounting standards.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Segment Reporting",
+      "source_section": "Document A",
+      "source_text": "Note 2: The Hutchison Asia Telecommunications results are reported under Finance & Investments and Others segment from 1 January 2024 and the comparative results for the year ended 31 December 2023 have been reclassified to the Finance & Investments and Others segment to conform with the year ended 31 December 2024 presentation to enable a better comparison of performance.",
+      "target_text": "Hutchison Asia Telecommunications 11,779 2% 11,628 2% 1% 4% (listed as a separate segment under Revenue)",
+      "error_description": "The segment reporting structure has changed. The target document explicitly lists 'Hutchison Asia Telecommunications' as a separate segment. However, the reference document's Note 2 indicates that these results have been reclassified and are now reported under the 'Finance & Investments and Others' segment from 2024, with 2023 comparatives also reclassified. This impacts segment-level comparability.",
+      "correction_needed": "Adjust segment-level analysis for 2023 and prior years to account for the reclassification if comparing against the 2024 presentation. Understand the impact on the 'Finance & Investments and Others' segment's reported figures.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "Total EBITDA 125,108 100% 127,309 100% -2% (2023 EBITDA: HK$127,309 million)",
+      "target_text": "Total EBITDA 104,880 100% 119,010 100% -12% (2023 EBITDA: HK$104,880 million)",
+      "error_description": "Total EBITDA for the common year 2023 shows a material difference. The Post-IFRS 16 reference document reports HK$127,309 million, while the Pre-IFRS 16 target document reports HK$104,880 million. This represents a significant difference of HK$22,429 million (approx. 21.4% higher in Post-IFRS 16), primarily due to the different accounting treatment of leases under IFRS 16.",
+      "correction_needed": "When comparing 2023 EBITDA, explicitly consider the accounting basis (Post-IFRS 16 vs Pre-IFRS 16). Do not directly compare these figures without understanding the underlying accounting differences and their impact.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "Total EBIT 58,758 100% 62,770 100% -6% (2023 EBIT: HK$62,770 million)",
+      "target_text": "Total EBIT 58,568 100% 72,864 100% -20% (2023 EBIT: HK$58,568 million)",
+      "error_description": "Total EBIT for the common year 2023 shows a material difference. The Post-IFRS 16 reference document reports HK$62,770 million, while the Pre-IFRS 16 target document reports HK$58,568 million. This represents a difference of HK$4,202 million (approx. 7.2% higher in Post-IFRS 16), primarily due to the different accounting treatment of leases under IFRS 16 (depreciation of right-of-use assets impacts EBIT).",
+      "correction_needed": "When comparing 2023 EBIT, explicitly consider the accounting basis (Post-IFRS 16 vs Pre-IFRS 16). Do not directly compare these figures without understanding the underlying accounting differences and their impact.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "Interest Expenses and Other Finance Costs (3)(24,050) (24,200) 1% (2023: HK$(24,200) million)",
+      "target_text": "Interest Expenses and Other Finance Costs (2)(20,147) (14,860) -36% (2023: HK$(20,147) million)",
+      "error_description": "Interest Expenses and Other Finance Costs for the common year 2023 show a material difference. The Post-IFRS 16 reference document reports HK$(24,200) million, while the Pre-IFRS 16 target document reports HK$(20,147) million. This represents a significant difference of HK$4,053 million (approx. 20.1% higher in Post-IFRS 16), directly attributable to the interest component of lease liabilities recognized under IFRS 16.",
+      "correction_needed": "When comparing 2023 Interest Expenses, explicitly consider the accounting basis (Post-IFRS 16 vs Pre-IFRS 16). Do not directly compare these figures without understanding the underlying accounting differences and their impact.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial Disclosure",
+      "source_section": "Document A",
+      "source_text": "Note 4: One-off items represent non-cash impairment and other provisions on the Group’s telecommunication business in Vietnam of HK$3.7 billion.",
+      "target_text": "Note 3: Comprise HK$18,957 million gain (before tax) from the disposal of UK tower assets (disposal gain after tax: HK$15,823 million) and Indonesian telecommunication business merger gain (HK$6,100 million), partly offset by non-cash impairments of the Gro...",
+      "error_description": "The nature and magnitude of 'One-off items' disclosed differ significantly between the two documents. The reference document details a HK$3.7 billion impairment in Vietnam for 2024/2023. The target document details a HK$12.8 billion one-off item for 2022, primarily comprising gains from UK tower asset disposal and Indonesian telecom merger, partially offset by impairments. These represent different events in different periods.",
+      "correction_needed": "Understand that 'one-off items' are specific to the reporting period and events. Do not assume comparability of 'one-off items' across the two documents without detailed analysis of their components and timing.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Reporting Change",
+      "source_section": "Document A",
+      "source_text": "2024 Annual Report (Reference) Note 2: \"The Hutchison Asia Telecommunications results are reported under Finance & Investments and Others segment from 1 January 2024 and the comparative results for the year ended 31 December 2023 have been reclassified to the Finance & Investments and Others segment to conform with the year ended 31 December 2024 presentation to enable a better comparison of performance.\"",
+      "target_text": "2023 Annual Report (Target) does not contain a reclassification note for Hutchison Asia Telecommunications for 2023 comparative results.",
+      "error_description": "The 2024 Annual Report (Reference) introduced a reclassification of 2023 comparative results for Hutchison Asia Telecommunications to the 'Finance & Investments and Others' segment. This reclassification was not disclosed or reflected in the 2023 Annual Report (Target), impacting comparability of segment performance for 2023.",
+      "correction_needed": "Be aware that 2023 segment data in the 2024 Annual Report (Reference) is reclassified compared to how it might have been presented in the 2023 Annual Report (Target).",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Reporting Scope",
+      "source_section": "Document A",
+      "source_text": "The 2024 Annual Report (Reference) provides detailed segment-level Revenue, EBITDA, EBIT, and full P&L breakdown (PBT, Tax, PAT, NCI) for 2023.",
+      "target_text": "The 2023 Annual Report (Target) snippet does not include detailed segment-level Revenue, EBITDA, EBIT, or full P&L breakdown (PBT, Tax, PAT, NCI) for 2023.",
+      "error_description": "The 2023 Annual Report (Target) snippet lacks the detailed breakdown of the 2023 P&L, including segment-level Revenue, EBITDA, and EBIT, which was available in the 2024 Annual Report (Reference).",
+      "correction_needed": "Refer to the 2024 Annual Report (Reference) for a comprehensive analysis of 2023 P&L performance, as the 2023 Annual Report (Target) snippet is less detailed.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Reporting Scope",
+      "source_section": "Document A",
+      "source_text": "The 2024 Annual Report (Reference) snippet does not include Total assets, Net assets, Net assets per share, Total principal amount of bank and other debts, Liquid assets, Net debt, Net debt to net total capital ratio, Earnings per share, Full year dividend per share, or Credit ratings for 2023.",
+      "target_text": "The 2023 Annual Report (Target) provides key financial information for 2023 including Total assets, Net assets, Net assets per share, Total principal amount of bank and other debts, Liquid assets, Net debt, Net debt to net total capital ratio, Earnings per share, Full year dividend per share, and Credit ratings.",
+      "error_description": "The 2023 Annual Report (Target) provides key financial health indicators and shareholder metrics for 2023 (e.g., balance sheet items, debt metrics, EPS, DPS, credit ratings) that are not present in the provided snippet of the 2024 Annual Report (Reference).",
+      "correction_needed": "Utilize the 2023 Annual Report (Target) for these specific financial health and shareholder metrics for 2023.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational / Infrastructure",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "The Hong Kong Offshore LNG Terminal, jointly developed by HK Electric and CLP Power, commences commercial operation. The terminal gives both companies direct access to international LNG markets and provides a long-term alternative fuel source to meet the city’s generation needs.",
+      "error_description": "New significant infrastructure project (Hong Kong Offshore LNG Terminal) commenced commercial operation, providing direct access to international LNG markets and an alternative fuel source.",
+      "correction_needed": "N/A - New highlight for the target year.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational / Asset Management",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "UK Rails’ first refurbished Class 395 Javelin re-enters passenger service with new seats and carpets, USB at-seat power sockets and LED lighting. Energy meters have also been installed to help reduce the energy and environmental impacts of the rail operator, Southeastern.",
+      "error_description": "Significant asset refurbishment (Class 395 Javelin) completed and re-entered service, including energy efficiency upgrades.",
+      "correction_needed": "N/A - New highlight for the target year.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational / Growth",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "Australian Gas Networks’ Hydrogen Park South Australia features the largest electrolyser in operation in Australia. By mid-2023, the number of premises to which blended renewable hydrogen is supplied has increased from 700 homes to nearly 4,000 homes and commercial properties.",
+      "error_description": "Significant growth in hydrogen supply: premises increased from 700 to nearly 4,000 by mid-2023.",
+      "correction_needed": "N/A - New highlight for the target year, showing significant growth.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "R&D / Biotech",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "CK Life Sciences presents promising preclinical data in liver cancer for its investigational dual-antigen cancer vaccine co-targeting PRAME (preferentially expressed antigen in melanoma) and PD-L1 (programmed death-ligand 1) at the 2023 Society for Immunotherapy of Cancer Annual Meeting in San Diego, USA.",
+      "error_description": "New R&D milestone: promising preclinical data presented for an investigational dual-antigen cancer vaccine in liver cancer.",
+      "correction_needed": "N/A - New highlight for the target year.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Regulatory / Biotech",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "HUTCHMED’s in-house discovered drug FRUZAQLA™ (fruquintinib), for the treatment of colorectal cancer, is the company’s first US FDA approved medicine.",
+      "error_description": "Major regulatory milestone: HUTCHMED's first US FDA approved medicine (FRUZAQLA™) for colorectal cancer.",
+      "correction_needed": "N/A - New highlight for the target year.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational / Infrastructure",
+      "source_section": "Document A",
+      "source_text": "Not mentioned in Reference highlights.",
+      "target_text": "HUTCHMED’s new flagship manufacturing facility in Shanghai, China, completes construction and commences operations.",
+      "error_description": "New significant infrastructure: HUTCHMED's flagship manufacturing facility in Shanghai completed construction and commenced operations.",
+      "correction_needed": "N/A - New highlight for the target year.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level EBITDA reported in Reference.",
+      "target_text": "Under Post-IFRS 16 basis, EBITDA was HK$16,415 million (2022: HK$19,007 million)",
+      "error_description": "New disclosure of Group EBITDA. A 13.7% decrease from HK$19,007 million (2022) to HK$16,415 million (2023).",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level EBIT reported in Reference.",
+      "target_text": "EBIT was HK$10,583 million (2022: HK$13,024 million).",
+      "error_description": "New disclosure of Group EBIT. An 18.8% decrease from HK$13,024 million (2022) to HK$10,583 million (2023).",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level underlying earnings performance reported in Reference.",
+      "target_text": "On a post IFRS-16 basis, excluding one-time gains in 2022 from the comparison, the decline in underlying earnings was 9%...",
+      "error_description": "New disclosure of a 9% decline in underlying earnings (post IFRS-16, excluding one-time gains in 2022).",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level reported earnings performance reported in Reference.",
+      "target_text": "...whereas on a reported basis, the Group’s earnings declined by 36%.",
+      "error_description": "New disclosure of a 36% decline in reported Group earnings (post IFRS-16).",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level cash flow from operations reported in Reference.",
+      "target_text": "Cash generation remained steady, with cash flow from operations excluding proceeds from one-time gains in 2022 declining by less than 5%...",
+      "error_description": "New disclosure of cash flow from operations (excluding one-time gains in 2022) declining by less than 5%.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level Free Cash Flow reported in Reference.",
+      "target_text": "...and Free Cash Flow increasing 12% year-on-year.",
+      "error_description": "New disclosure of Free Cash Flow increasing 12% year-on-year.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level profit attributable to ordinary shareholders reported in Reference.",
+      "target_text": "Profit attributable to ordinary shareholders on a pre-IFRS 16 basis of HK$23,243 million, excluding the one-time net gain in 2022, declined by 8% in reported currency and 7% in local currencies against last year.",
+      "error_description": "New disclosure of Profit attributable to ordinary shareholders (pre-IFRS 16, excluding one-time net gain in 2022) of HK$23,243 million, representing an 8% decline in reported currency and 7% in local currencies.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level reported profit decrease reported in Reference.",
+      "target_text": "On a reported basis, the decrease was 33% in reported and local currencies when compared to 2022.",
+      "error_description": "New disclosure of a 33% decrease in profit attributable to ordinary shareholders on a reported basis (pre-IFRS 16) compared to 2022.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level earnings per share reported in Reference.",
+      "target_text": "Reported earnings per share were HK$6.14 for the year ended 31 December 2023 (31 December 2022 – HK$9.57).",
+      "error_description": "New disclosure of Reported earnings per share decreasing from HK$9.57 (2022) to HK$6.14 (2023), a 35.8% decline.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level final dividend reported in Reference.",
+      "target_text": "The Board of Directors recommends a final dividend of HK$1.775 per share (2022 final dividend – HK$2.086 per share)...",
+      "error_description": "New disclosure of recommended final dividend decreasing from HK$2.086 (2022) to HK$1.775 (2023), a 14.9% decline.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No group-level full year dividend reported in Reference.",
+      "target_text": "...the full year dividend amounts to HK$2.531 per share (2022 full year dividend – HK$2.926 per share).",
+      "error_description": "New disclosure of full year dividend decreasing from HK$2.926 (2022) to HK$2.531 (2023), a 13.5% decline.",
+      "correction_needed": "Verify against official financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Strategic",
+      "source_section": "Document A",
+      "source_text": "No information on UK telecom merger in Reference.",
+      "target_text": "In particular, the UK telecom merger announced in the first half has entered Phase 1 review by the competition authorities in the UK, representing satisfactory progress to date.",
+      "error_description": "New strategic update: UK telecom merger has entered Phase 1 review by competition authorities.",
+      "correction_needed": "Monitor strategic developments.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Strategic",
+      "source_section": "Document A",
+      "source_text": "No information on Italy network joint venture in Reference.",
+      "target_text": "However, important conditions precedent to the agreements relating to a proposed network joint venture in Italy were not met and accordingly these agreements were terminated in February 2024.",
+      "error_description": "New strategic update: Proposed network joint venture in Italy terminated in February 2024 due to unmet conditions precedent.",
+      "correction_needed": "Assess impact of deal termination on Group strategy and financials.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No group-level TEU volume for Ports division reported in Reference.",
+      "target_text": "The Ports and Related Services division handled 82.1 million twenty-foot equivalent units (“TEU”) through 293 operating berths in 2023, a 3% drop compared to 2022...",
+      "error_description": "New operational metric: Ports division handled 82.1 million TEU in 2023, a 3% drop compared to 2022.",
+      "correction_needed": "Monitor divisional performance and market conditions.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No specific impact on Cenovus Energy profit contribution reported in Reference.",
+      "target_text": "...profit contribution from Cenovus Energy, the latter being significantly impacted by FIFO losses resulting from sharp declines in commodity prices in the fourth quarter, offsetting improving operating performance.",
+      "error_description": "New disclosure of significant negative impact on Cenovus Energy profit contribution due to FIFO losses from sharp declines in Q4 commodity prices.",
+      "correction_needed": "Assess impact on Group's energy sector investments.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific performance details for Telecommunications division reported in Reference.",
+      "target_text": "The Telecommunications division, although growing revenues, continued to be adversely impacted by cost price inflation.",
+      "error_description": "New operational update: Telecommunications division growing revenues but adversely impacted by cost price inflation.",
+      "correction_needed": "Monitor divisional performance and cost management.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "No specific overall performance details for Retail division reported in Reference.",
+      "target_text": "...and the Retail division overall continued to achieve excellent year-on-year growth in the second half despite continued weakness in consumer spending in Hong Kong and the Mainland.",
+      "error_description": "New operational update: Retail division achieved excellent year-on-year growth in H2 despite weak consumer spending in Hong Kong and Mainland.",
+      "correction_needed": "Monitor divisional performance and market conditions.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Economic & Market Conditions",
+      "source_section": "Document A",
+      "source_text": "Looking ahead to 2024, there are signs of cautious optimism for growth in demand, as observed through the US retailers who have sufficiently de-stocked to start planning for a stable ramp-up in purchase orders in 2024, as well as positive outlook on general market demands in other regions such as India, Middle East, Africa and South America.",
+      "target_text": "Economic conditions in early 2024 were relatively benign with easing inflation and generally within consensus growth. Nevertheless, energy and input costs continued to increase in the UK and Europe while anticipated loosening of monetary policy in the US did not materialise and the US Dollar as a result remained persistently strong by historical standards. Since the third quarter of the year volatility has increased in equity, currency, bond and debt markets in the US and in several of the major markets in which our businesses operate. Geopolitical and trade tensions have also risen significantly. Commodity markets have fluctuated significantly with oil, gas and refined products prices generally weak as a result of demand concerns associated with weak economic activity.",
+      "error_description": "The actual economic and market conditions in 2024 were significantly more challenging and volatile than the earlier 'cautious optimism' outlook, with increased costs, strong USD, market volatility, rising geopolitical tensions, and weak commodity prices.",
+      "correction_needed": "Assess the impact of these deteriorating conditions on future forecasts and strategic planning.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "Note 2: Under Post-IFRS 16 basis, EBITDA was HK$25,507 million (2022: HK$23,359 million); EBIT was HK$13,849 million (2022: HK$11,831 million). Looking ahead to 2024... The Ports division expects moderate growth in volume and earnings going into 2024... The European and Asian businesses, which have already exceeded pre-pandemic levels, should continue to deliver solid performances, while improvement is expected for the Mainland and Hong Kong operations...",
+      "target_text": "Underlying profit attributable to ordinary shareholders on a pre-IFRS 16 basis of HK$20,770 million decreased 10% in local currencies against 2023... Including the one-time non-cash impairment and other provisions on the telecommunication business in Vietnam, on a Post-IFRS 16 basis, reported profit attributable to ordinary shareholders of HK$17,088 million decreased 27% against last year.",
+      "error_description": "Despite positive divisional outlooks and 2023 growth, the actual overall Group profitability for 2024 saw a significant decline (10% to 27% decrease) compared to 2023, indicating a material negative variance from an implied stable/growing outlook.",
+      "correction_needed": "Reconcile actual 2024 profit figures with prior year's implied outlook and divisional performance expectations.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial Performance",
+      "source_section": "Document A",
+      "source_text": "No specific earnings per share outlook or figure for 2024 was provided in the prior year's report.",
+      "target_text": "Reported earnings per share were HK$4.46 for the year ended 31 December 2024 (31 December 2023 – HK$6.14).",
+      "error_description": "The reported EPS for 2024 of HK$4.46 represents a significant decrease from HK$6.14 in 2023, a material decline in shareholder value that was not previously disclosed.",
+      "correction_needed": "Analyze the drivers of the EPS decline and its impact on shareholder value and future projections.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Shareholder Returns",
+      "source_section": "Document A",
+      "source_text": "No dividend information or outlook for 2024 was provided in the prior year's report.",
+      "target_text": "The Board of Directors recommends a final dividend of HK$1.514 per share (2023 final dividend – HK$1.775 per share), payable on Thursday, 12 June 2025... Combined with the interim dividend of HK$0.688 per share, the full year dividend amounts to HK$2.202 per share (2023 full year dividend – HK$2.531 per share).",
+      "error_description": "The recommended final and full-year dividends for 2024 are materially lower than those for 2023, indicating a significant reduction in shareholder returns that was not previously disclosed.",
+      "correction_needed": "Evaluate the implications of the dividend reduction on investor sentiment and capital allocation strategy.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Exceptional Items / Financial Performance",
+      "source_section": "Document A",
+      "source_text": "No mention of a one-time non-cash impairment or other significant provisions for 2024 was made in the prior year's report.",
+      "target_text": "During the year, the Group recognised one-time non-cash impairment and other provisions on its telecommunication business in Vietnam of HK$3.7 billion as the operating conditions continue to be under significant pressure.",
+      "error_description": "A significant one-time non-cash impairment and other provisions of HK$3.7 billion were recognized in 2024, materially impacting reported profit, which was not anticipated or mentioned in the prior year's report.",
+      "correction_needed": "Investigate the underlying reasons for the impairment and its potential long-term impact on the telecommunication business and Group's financial health.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "MEDIUM",
+      "category": "Divisional Performance",
+      "source_section": "Document A",
+      "source_text": "Looking ahead... The European and Asian businesses, which have already exceeded pre-pandemic levels, should continue to deliver solid performances, while improvement is expected for the Mainland and Hong Kong operations through store network optimisation and various initiatives.",
+      "target_text": "Underlying EBITDA increased 2% in local currencies compared to 2023, primarily from good growth in the Ports division, improvements across all of the operations in CKHGT, as well as stable performance from the Retail and Infrastructure divisions...",
+      "error_description": "The Retail division's actual performance in 2024 was characterized as 'stable', a less optimistic outcome compared to the prior year's outlook of 'solid performances' and 'improvement expected' for its key regions.",
+      "correction_needed": "Analyze the factors that led to a 'stable' performance versus the anticipated 'solid' or 'improved' performance in the Retail division.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Scope",
+      "source_section": "Document A",
+      "source_text": "Ports and Related Services\nThis division reported revenue of HK$45,282 million, an increase of 11% compared to 2023, primarily driven by 6% higher throughput with \ngrowth across all segments, a 13% uplift in storage income and the favourable performance of a shipping line associated company. Consequently, \nEBITDA(1) of HK$16,172 million and EBIT(1) of HK$11,873 million, increased by 19% and 27% respectively compared to 2023, due to higher revenue as \nmentioned above and effective cost controls.\nLooking ahead to 2025, there may be headwinds with supply chain disruptions anticipated in the early part of the year due to shipping lines \ntransitioning into their new alliances, as well as ongoing geopolitical risk impacting global trade. However, moderate organic growth is \nexpected to continue mainly from Asia and Middle East, which together with expansion at existing terminal facilities and strengthening strategic \npartnerships, the division will look to deliver improvements in operating results in the coming year.\nNote 1: Under Post-IFRS 16 basis, EBITDA was HK$18,848 million (2023: HK$16,415 million); EBIT was HK$13,123 million (2023: HK$10,583 million).",
+      "target_text": "(Absent)",
+      "error_description": "The 'Ports and Related Services' division, including its detailed financial performance (2024 vs 2023) and 2025 outlook, is present in the Reference document but entirely absent from the Target document. This indicates a significant change in reporting scope or focus.",
+      "correction_needed": "Confirm if 'Ports and Related Services' is no longer a reportable segment or if reporting has shifted.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Scope",
+      "source_section": "Document A",
+      "source_text": "Retail\nThe division’s total revenue of HK$190,193 million increased by 4% in reported currency against last year, while EBITDA(2) and EBIT(2) of  \nHK$16,395 million and HK$13,018 million both increased by 1%. In local currencies, total revenue increased by 5%, while EBITDA and EBIT both \nincreased by 2%. Most operations in this division delivered favourable performance, except for non-ASEAN Asia regions which suffered from \ndeclined store footfall and weak consumer confidence. Excluding the non-ASEAN Asia regions, EBITDA and EBIT both achieved a strong growth of \n10% in local currencies against last year.\nLooking ahead, the European and ASEAN Asian businesses are projected to maintain strong performance, while the Asian operations in non-\nASEAN markets are anticipated to show improvement through store network optimisation and various strategic actions. Leveraging its 170 million \nloyalty customer base, this division will focus on deepening customer engagement and maximising lifetime value, maintaining a rapid return on \ninvestment for store openings, as well as delivering revenue growth through its online plus offline platform strategy.\nNote 2: Under Post-IFRS 16 basis, EBITDA was HK$25,594 million (2023: HK$25,507 million); EBIT was HK$14,099 million (2023: HK$13,849 million).",
+      "target_text": "(Absent)",
+      "error_description": "The 'Retail' division, including its detailed financial performance (2024 vs 2023) and 2025 outlook, is present in the Reference document but entirely absent from the Target document. This indicates a significant change in reporting scope or focus.",
+      "correction_needed": "Confirm if 'Retail' is no longer a reportable segment or if reporting has shifted.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Scope",
+      "source_section": "Document A",
+      "source_text": "(Absent)",
+      "target_text": "CK Hutchison Group Telecom\nRevenue of CK Hutchison Group Telecom (“CKHGT”) was HK$86,814 million (€10,199 million), 4% higher against last year in reported currency. \nEBITDA(3) and EBIT(3) of HK$22,341 million (€2,668 million) and HK$2,265 million (€307 million), excluding the impact of one-time net gain(4) of \nHK$7,918 million recognised in 2022, were 8% and 54% lower than last year in reported currency, primarily due to lower contribution from  \n3 Group Europe. On a reported basis, EBITDA and EBIT were 31% and 82% lower than last year respectively in reported currency.",
+      "error_description": "The 'CK Hutchison Group Telecom' division, including its detailed financial performance (2023 vs 2022) and related IFRS 16 notes, is entirely new in the Target document and not present in the Reference document. This indicates a significant addition to the reporting scope or focus.",
+      "correction_needed": "Understand the reason for the inclusion of this new division in the Target document's reporting scope.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Operational",
+      "source_section": "Document A",
+      "source_text": "(Absent)",
+      "target_text": "33 Group Europe\nAs at 31 December 2023, the active customer base of 3 Group Europe stands at 40.2 million, 1% higher than last year mainly due to increase in the \ncontract customer segments. Customer growth overall was partly offset by lower customer base of Wind Tre which strategically targets a higher \naverage customer lifetime value for its base as a whole. All other operations reported higher or stable customer base against last year.\nAlthough Italy’s wholesale revenue continued to decline year-on-year by approximately HK$1.4 billion,",
+      "error_description": "Detailed operational information for '3 Group Europe', including active customer base (40.2 million as of Dec 2023), customer growth drivers, and Italy's wholesale revenue decline (HK$1.4 billion), is new in the Target document and not present in the Reference document.",
+      "correction_needed": "Review the operational performance and strategic implications of 3 Group Europe.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "net profit was impacted by treasury items including higher interest cost and lower foreign exchange gain, resulting in the announced net profit under Post-IFRS 16 basis of HK$8,115 million being 1% higher than last year.",
+      "target_text": "CKI announced a net profit attributable to shareholders under Post-IFRS 16 basis of HK$8,027 million. CKI’s 2022 results included the one-off \ngain from the partial disposal of Northumbrian Water in 2022, excluding which, net profit increased by 12% year-on-year. On a reported basis, \nnet profit was 4% higher than last year. CKI also generated a record high funds from operations of HK$8.6 billion in 2023 with steady and robust \nrevenue streams from the strong asset base.",
+      "error_description": "The reported net profit for CKI under Post-IFRS 16 basis is HK$8,115 million (1% higher than 2023) in the Reference document (2024 data), compared to HK$8,027 million (4% higher than 2022 reported, 12% higher excluding one-off gain) in the Target document (2023 data). Additionally, the Target document introduces a 'record high funds from operations of HK$8.6 billion in 2023' which is not mentioned in the Reference.",
+      "correction_needed": "Reconcile the different reported net profit figures and growth rates, noting the different reporting periods (2024 vs 2023). Analyze the new FFO metric.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Strategic",
+      "source_section": "Document A",
+      "source_text": "Looking into 2025, this division’s regulated businesses will continue to provide steady and recurring income...",
+      "target_text": "Looking into 2024, this division’s regulated businesses will continue to provide steady and recurring income...",
+      "error_description": "The forward-looking statement for the Infrastructure division's outlook year has changed from 'Looking into 2025' in the Reference document to 'Looking into 2024' in the Target document, reflecting different reporting periods.",
+      "correction_needed": "Note the shift in the outlook timeframe.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Strategic",
+      "source_section": "Document A",
+      "source_text": "(Absent)",
+      "target_text": "The division remains focused to decarbonise its own operations and is well positioned to meet the challenges presented by climate change \nthrough innovative alternatives and cleaner sources of energy. The division’s electricity distribution networks are leading the way in adopting low \ncarbon technologies through smart grid schemes, expanding use of electric vehicles and integrating renewable energy into its charging facilities. \nEDL continued to be a leading global sustainable energy provider. As for the gas distribution network, Northern Gas Networks, Wales & West \nGas Networks, and Australian Gas Infrastructure Group are at the forefront of the hydrogen transition, while Dutch Enviro Energy and Enviro NZ \ncontinue to be major operators of waste management and recycling in their own countries. Other operations including UK Rails’ battery trains, \nista’s new heating, energy and water consumption tracking devices, as well as Canadian Power’s Okanagan wind farms and HK Electric’s Offshore \nTerminal are all major sustainability projects facilitating decarbonisation of this division. In 2023, an approximate 740,000tCO2 of scope 1 and 2 \nemission reduction has been achieved reaching around 18% of the set reduction targets.",
+      "error_description": "A significant new section detailing the Infrastructure division's focus on sustainability and decarbonisation, including specific initiatives (e.g., smart grids, EVs, hydrogen transition, waste management, battery trains, wind farms) and a quantifiable emission reduction achievement (740,000tCO2 in 2023, 18% of targets), is present in the Target document but entirely absent from the Reference document.",
+      "correction_needed": "Analyze the new strategic focus on sustainability and its potential impact on the division.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "(Absent, Reference has Note 1 and 2 for Ports and Retail)",
+      "target_text": "Note 3: Under Post-IFRS 16 basis, EBITDA was HK$29,081 million (2022: HK$39,002 million); EBIT was HK$3,191 million (2022: HK$14,216 million).\nNote 4: Comprising gain from the disposal of the Group’s interest in the UK tower assets to Cellnex of HK$18,957 million, partly offset by a non-cash impairment of \ngoodwill on the Group’s telecommunication business in Italy of HK$11,039 million. Under Post-IFRS 16 basis, the net gain was HK$8,021 million.\nNote 5: Under Post-IFRS 16 basis, EBITDA was HK$27,675 million (2022: HK$30,144 million); EBIT was HK$3,312 million (2022: HK$6,859 million).",
+      "error_description": "New financial notes (Note 3, 4, 5) are introduced in the Target document, providing specific Post-IFRS 16 EBITDA/EBIT figures for Telecom (2023 vs 2022), details on a one-off gain from UK tower assets disposal (HK$18,957 million), and a non-cash impairment of goodwill in Italy (HK$11,039 million). These notes and their associated financial details are not present in the Reference document.",
+      "correction_needed": "Review the implications of these new financial disclosures, particularly the one-off gain and impairment, on the Group's overall financial performance.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Scope/Strategy",
+      "source_section": "Document A",
+      "source_text": "The Reference document primarily focuses on CK Hutchison Group Telecom and 3 Group Europe, reporting on 2024 vs 2023 financial performance and a 2025 outlook.",
+      "target_text": "The Target document introduces detailed reporting for Hutchison Asia Telecommunications (HAT), Indosat Ooredoo Hutchison (IOH), and Cenovus Energy, as well as CKHGT's climate action plan, reporting on 2023 vs 2022 financial performance and a 2024 outlook.",
+      "error_description": "Significant expansion in the scope of entities and strategic areas reported, and a shift in the primary reporting period between the two documents.",
+      "correction_needed": "Understand the reason for the change in reporting focus and period between the two documents.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "ESG/Strategy",
+      "source_section": "Document A",
+      "source_text": "No specific climate action plan or detailed ESG targets for CKHGT were provided in the Reference document.",
+      "target_text": "CKHGT remains committed to its climate action plan and achievement of its Science-Based Targets, including reducing scope 1 and 2 emissions by 50% by 2030 and reducing scope 3 emissions by 42% by 2030 versus a 2020 baseline. In 2023, approximately 194,000tCO2 of emission reduction in scope 1 and 2 has been achieved as well, which is around 80% of its targeted reductions. It has also formally committed to setting a long-term net-zero target to be validated by the Science Based Targets initiative.",
+      "error_description": "Introduction of a detailed climate action plan, specific emission reduction targets, and 2023 achievements for CKHGT, which were not previously detailed.",
+      "correction_needed": "Review the full ESG report for further details on climate action and targets.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Financial/Operational",
+      "source_section": "Document A",
+      "source_text": "No specific financial or operational details for Hutchison Asia Telecommunications (HAT) were provided in the Reference document.",
+      "target_text": "Hutchison Asia Telecommunications (“HAT”) includes the Group’s telecommunication businesses in Indonesia, Vietnam and Sri Lanka. HAT’s active customer accounts decreased by 5% compared to last year to approximately 117.1 million as of 31 December 2023... Total revenue of HK$11,779 million increased by 1%, whilst EBITDA(6) and EBIT(6) of HK$3,952 million and HK$1,612 million decreased by 58% and 76% respectively in 2023 when compared to last year, mainly due to the net gain of HK$5.1 billion(7) from the completion of the merger transaction in 2022, partly offset by a non-cash impairment in the Group’s telecommunication business in Sri Lanka. Note 6: Under Post-IFRS 16 basis, EBITDA was HK$6,011 million (2022: HK$12,478 million); EBIT was HK$2,388 million (2022: HK$8,582 million).",
+      "error_description": "Detailed financial and operational performance for HAT, including a significant decrease in EBITDA (-58%) and EBIT (-76%) in 2023 compared to 2022, is newly reported.",
+      "correction_needed": "Analyze the impact of HAT's performance on the overall group results and the sustainability of its strategic initiatives.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "Total revenue of HK$11,779 million increased by 1%, whilst EBITDA(6) and EBIT(6) of HK$3,952 million and HK$1,612 million decreased by 58% and 76% respectively in 2023 when compared to last year, mainly due to the net gain of HK$5.1 billion(7) from the completion of the merger transaction in 2022...",
+      "target_text": "Note 7: Under Post-IFRS 16 basis, the net gain was HK$6.2 billion. For further information, please see Note 5(b)(xviii) to the Financial Statements of this Annual Report.",
+      "error_description": "A direct numerical contradiction exists within the Target document regarding the net gain from the 2022 merger transaction, stated as HK$5.1 billion in the main text and HK$6.2 billion in Note 7.",
+      "correction_needed": "Clarify the correct net gain figure from the financial statements.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Financial/Operational",
+      "source_section": "Document A",
+      "source_text": "No specific financial or operational details for Indosat Ooredoo Hutchison (IOH) were provided in the Reference document.",
+      "target_text": "The Group’s 41.154% owned joint venture, Indosat Ooredoo Hutchison (“IOH”) reported a 9.6% increase in total revenue, driven by a 14.8% year-on-year growth in data traffic from the expanded network and improvement in customer experience, mitigating a 3% lower customer base from the subscribers rationalisation. Excluding the net gains arising from disposal of non-core assets in both years, IOH’s underlying EBITDA and net profit, on a Post-IFRS 16 basis, increased by 21% and 144% respectively, reflecting both strong revenue growth and continued cost optimisation.",
+      "error_description": "Detailed financial performance for IOH, including strong growth in revenue (+9.6%), underlying EBITDA (+21%), and net profit (+144%) in 2023, is newly reported.",
+      "correction_needed": "Assess the contribution of IOH to the Group's overall performance and future growth prospects.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No specific financial details for the Group’s share of Cenovus Energy were provided in the Reference document.",
+      "target_text": "The Group’s 16.9% share of Cenovus Energy’s Post-IFRS 16 EBITDA, EBIT and net earnings were HK$10,094 million, HK$5,564 million and HK$3,963 million, a decrease of HK$3,657 million, HK$3,860 million and HK$2,370 million compared to last year respectively, mainly reflecting the decline in commodity prices, as well as reduced production volume due to unplanned outages and delays in completing certain downstream facility t",
+      "error_description": "Detailed financial performance for Cenovus Energy, showing significant decreases in EBITDA, EBIT, and net earnings in 2023 compared to 2022, is newly reported.",
+      "correction_needed": "Evaluate the impact of commodity price fluctuations and operational issues on this investment.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "No specific net debt to net total capital ratio was provided in the Reference document.",
+      "target_text": "The consolidated net debt to net total capital ratio under IFRS 16 basis, after including IFRS 16 impact in total equity, was 16.2% (31 December 2022: 16.9%).",
+      "error_description": "A new key financial leverage metric, the consolidated net debt to net total capital ratio, is introduced, showing a decrease from 16.9% (2022) to 16.2% (2023).",
+      "correction_needed": "Analyze the implications of the change in leverage ratio for the Group's financial health.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Strategic/Event",
+      "source_section": "Document A",
+      "source_text": "3 UK and Vodafone UK merger approval from the competition authorities (“CMA”) was received in December 2024 and the Group is working with CMA to put in place the final undertakings in order to close the transaction with completion expected within the first half of 2025.",
+      "target_text": "This significant merger approval event is not mentioned in the Target document.",
+      "error_description": "The approval of the 3 UK and Vodafone UK merger in December 2024, a major strategic event, is reported in the Reference document but not in the Target document, reflecting the different reporting periods.",
+      "correction_needed": "Note the timing of this event relative to the reporting periods of the two documents.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Strategy/Outlook",
+      "source_section": "Document A",
+      "source_text": "Looking ahead to 2025, the operations will focus on delivering stable underlying performance through growing the customer base, continuing revenue initiatives, stringent cost discipline and stabilising depreciation under tight management of capital spending. The Group will also comprehensively review ways and means of enhancing productivity and significantly reducing its operating and capital cost base. This in depth review will be completed and new targets announced during the year.",
+      "target_text": "Looking ahead to 2024, with inflation ebbing, the operations are expected to deliver improvement in underlying performances from continuing revenue initiatives, cost discipline and stabilising depreciation from decrease in capital spending.",
+      "error_description": "The 2025 outlook (Reference) includes a new, more aggressive strategic initiative to 'comprehensively review ways and means of enhancing productivity and significantly reducing its operating and capital cost base' with new targets, which is not present in the 2024 outlook (Target). The 2024 outlook also specifically mentions 'decrease in capital spending' as a driver for stabilising depreciation.",
+      "correction_needed": "Monitor the progress of the comprehensive review and the announcement of new targets in the later reporting period.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Environmental/Sustainability",
+      "source_section": "Document A",
+      "source_text": "Overall, the Group has been on track in achieving targets, reducing approximately 10% in scope 1 and scope 2 emission compared against our 2020 emission.",
+      "target_text": "During the past year, the Group has reduced approximately 20% carbon emission as compared to the baseline, on track with the decarbonisation pathway set out in the reduction targets.",
+      "error_description": "Reported carbon emission reduction doubled from approximately 10% (2023 report) to approximately 20% (2024 report) compared to the baseline.",
+      "correction_needed": "N/A",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Regulatory/Sustainability",
+      "source_section": "Document A",
+      "source_text": "In response to the heightening government regulatory requirements and expectation in sustainability, the Group has formed specialised workgroups since 2020, including the sustainability committee of the Board and sustainability working group, aiming to keep management and stakeholders fully abreast on the sustainability performance, and to review and update relevant strategy as necessary.",
+      "target_text": "With increasing and more stringent disclosure requirements on the horizon, particularly in regions of the European Union and Hong Kong regarding the Corporate Sustainability Disclosure Directive and International Financial Reporting Standards, the Group took the initiative in 2024 by early engaging with service consultants to understand the requirements and to prepare for future compliance needs. The Group has also accepted the invitation from the Carbon Disclosure Project and taken the initiative on disclosure participation, which further enhanced the transparency of the Group’s sustainability performance.",
+      "error_description": "The 2024 report details specific new regulatory compliance and disclosure initiatives (EU/HK Corporate Sustainability Disclosure Directive, IFRS, Carbon Disclosure Project participation) not mentioned in the 2023 report, indicating a more advanced and specific stage of preparation.",
+      "correction_needed": "N/A",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "ESG/HR",
+      "source_section": "Document A",
+      "source_text": "During the first half of this year, 3 UK and Wind Tre were recognised by national awards schemes as being among the best national employers, and 3 Sweden also received the award of Career Company 2023.",
+      "target_text": "The Group’s commitments are recognised with 3 Austria, 3 Hong Kong, 3 Sweden and Wind Tre named among the best employers of respective jurisdiction. 3 Ireland was also awarded with “Investors in Diversity Gold” standard in 2024, while UK Power Networks received the “Diversity and Inclusion Strategy of the Year” from the Women in Green Business Awards in London. The AS Watson Group was also announced as the first health and beauty retailer signatory of the Women’s Empowerment Principle from the United Nations Entity for Gender Equality and Empowerment, demonstrating the Group’s overall dedication to a diversified workplace.",
+      "error_description": "The list of entities receiving employer/diversity recognition expanded significantly in the 2024 report to include 3 Austria, 3 Hong Kong, 3 Ireland, UK Power Networks, and AS Watson Group, while 3 UK is no longer explicitly listed.",
+      "correction_needed": "N/A",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Reporting/Outlook",
+      "source_section": "Document A",
+      "source_text": "Outlook Although operating conditions for the Group’s businesses have shown signs of improvement, particularly slowing inflation, modestly improving trade, an increasing probability of moderate monetary easing, and sustained consumer demand in the Retail businesses, 2024 remains fraught with uncertainties. Global growth prospects are uneven and unbalanced and geo-political risks remain heightened, particularly with the upcoming national elections in the US and in several major countries in which the Group operates. Accordingly, the Group will maintain a prudent approach to managing our businesses this year with a strong focus on cash flow and tight management of capital expenditures and new investments. The Group will continue to explore selective value accretive transactions for shareholders. However, as a matter of policy, the Group will maintain its strong liquidity and financial profile and ensure that all investing activities are consistent with maintaining the current investment grade ratings.",
+      "target_text": "[No comparable outlook section for the subsequent year]",
+      "error_description": "The 2023 report (Old Year) provided a detailed outlook for 2024, but the 2024 report (New Year) does not include a similar forward-looking outlook for 2025.",
+      "correction_needed": "N/A",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "INFO",
+      "category": "Financial",
+      "source_section": "Document A",
+      "source_text": "[No specific financial figures for overall group/segment performance in the 2023 report]",
+      "target_text": "Finance & Investments and Others This segment reported adverse EBITDA(5) and EBIT(5) results compared to last year, primarily due to the one-time non-cash impairment and other provisions on the telecommunication business in Vietnam of HK$3,740 million(6), certain treasury gains on non-core asset disposals in 2023 not recurring in 2024, as well as lower contribution from Cenovus Energy. The Group’s 17.4% share of Cenovus Energy’s Post-IFRS 16 EBITDA, EBIT and net earnings were HK$9,311 million, HK$4,491 million and HK$3,041 million, a decrease of HK$783 million, HK$1,073 million and HK$922 million compared to last year respectively, mainly reflecting the decline in commodity prices, partly offset by increase in production volume. The Group’s telecommunications joint venture in Indonesia, Indosat Ooredoo Hutchison (“IOH”) continued to report robust revenue growth of 9%, primarily driven by an increase in data traffic and an enhanced customer experience from the expanded network, resulting in the Group’s share of IOH EBITDA increasing by 4% in reported currency. Excluding the net gains from the disposal of non-core assets in 2023 not recurring in 2024, the Group’s share of IOH’s underlying EBITDA increased 12% year-on-year, reflecting revenue growth and disciplined cost control. The Group’s liquidity and financial profile remain strong. Consolidated cash and liquid investments totalled HK$129,445 million and consolidated total bank and other debts(7) amounted to HK$259,059 million, resulting in consolidated net debt(7) of HK$129,614 million (31 December 2023 – HK$131,810 million) and net debt to net total capital ratio(7) (8) of 16.2% (31 December 2023 – 16.1%).",
+      "error_description": "The 2024 report (New Year) introduces detailed financial performance metrics and balance sheet figures (e.g., EBITDA, EBIT, net earnings, cash, debt, ratios) that were not present in the 2023 report (Old Year).",
+      "correction_needed": "N/A",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Accounting/Reporting",
+      "source_section": "Document A",
+      "source_text": "[No reclassification note in the 2023 report]",
+      "target_text": "Note 5: The Hutchison Asia Telecommunications results are reported under Finance & Investments and Others segment from 1 January 2024 and the comparative results for the year ended 31 December 2023 have been reclassified to the Finance & Investments and Others segment to conform with the year ended 31 December 2024 presentation to enable a better comparison of performance.",
+      "error_description": "A reclassification of Hutchison Asia Telecommunications results from 1 January 2024 is noted in the 2024 report, impacting the comparability of 2023 figures presented in the 2024 report.",
+      "correction_needed": "Understand the impact of reclassification on historical financial comparisons.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFORMATIONAL",
+      "category": "Strategic / ESG",
+      "source_section": "Document A",
+      "source_text": "The Reference (Old Year) statement does not contain a dedicated section or specific details on sustainability initiatives, targets, or achievements.",
+      "target_text": "In April 2023, the Group released its fourth Sustainability Report, which details its first Group-wide emissions reduction targets. The Group has committed to halving scope 1 and 2 emissions by 2035 versus the 2020 baseline as well as the pursuit of net-zero carbon emissions across its value chain by 2050. These targets are based on the robust strategies being put in place at each of the Group’s core businesses. Overall, the Group has been on track in achieving targets, reducing approximately 10% in scope 1 and scope 2 emission compared against our 2020 emission. In response to the heightening government regulatory requirements and expectation in sustainability, the Group has formed specialised workgroups since 2020, including the sustainability committee of the Board and sustainability working group, aiming to keep management and stakeholders fully abreast on the sustainability performance, and to review and update relevant strategy as necessary. As an example, the Group’s newly published biodiversity policy demonstrates our commitment to natural resource protection. The Group is both conscious about the impacts generated from its existing operations and future investment. The Group’s 10 net zero transition opportunities identify risk and opportunity that guide its business divisions to sustainable investment. For the Infrastructure division, it is progressively adopting low carbon technologies such as network digitalisation, hydrogen transition, electric vehicles, heat pumps and renewable energy generation. The Port division commits that new mobile and stationary machinery will be fully electric or supplemented with other forms of clean energy going forward. The Telecommunication division continues to invest in the transition to 5G in 2023, including network equipment upgrades, implementation of energy efficient network features, and virtualisation of networks, all of which are leading to more efficient processing of data traffic and energy saving. To better serve the Group’s customers, the Retail division has also joined the EcoBeautyScore Consortium in 2023, an alliance that includes over 70 cosmetics industry stakeholders and offers details from a harmonised and scoring system for products comparison based on environmental impact. Customers are able to make a more sustainable choice during purchase from a long list of products offered by the Group and achieve the goal of being a “sustainable consumer”. Developing workplaces where employees of the Group feel supported, recognised and included continues to be one of the core objectives of the Group. During the first half of this year, 3 UK and Wind Tre were recognised by national awards schemes as being among the best national employers, and 3 Sweden also received the award of Career Company 2023.",
+      "error_description": "The Target (New Year) statement introduces a comprehensive new 'Sustainability' section. This represents a significant strategic shift and new reporting focus, including specific numerical targets (halving Scope 1 & 2 emissions by 2035 vs 2020 baseline, net-zero by 2050), a reported 10% reduction in emissions, new governance structures (sustainability committee, workgroups since 2020), a new biodiversity policy, and detailed divisional initiatives and employee recognition related to ESG.",
+      "correction_needed": "Review the Group's expanded ESG strategy, financial commitments related to sustainability, and progress against stated targets. Assess potential impact on long-term value, regulatory compliance, and stakeholder relations.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFORMATIONAL",
+      "category": "Economic Outlook / Strategic",
+      "source_section": "Document A",
+      "source_text": "The operating environment for the Group’s businesses is expected to be both volatile and unpredictable.",
+      "target_text": "Although operating conditions for the Group’s businesses have shown signs of improvement, particularly slowing inflation, modestly improving trade, an increasing probability of moderate monetary easing, and sustained consumer demand in the Retail businesses, 2024 remains fraught with uncertainties. Global growth prospects are uneven and unbalanced and geo-political risks remain heightened, particularly with the upcoming national elections in the US and in several major countries in which the Group operates.",
+      "error_description": "The Group's assessment of the operating environment has shifted from a general 'volatile and unpredictable' to acknowledging 'signs of improvement' (slowing inflation, improving trade, monetary easing, sustained consumer demand). While still highlighting uncertainties, the tone is more nuanced and specific, mentioning 2024 and specific geo-political risks (US elections). This constitutes a material change in the outlook's underlying assumptions.",
+      "correction_needed": "Analyze the underlying economic data and geopolitical forecasts to validate the Group's updated outlook. Assess potential implications for revenue growth, cost structures, and investment decisions based on this revised perspective.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "INFORMATIONAL",
+      "category": "Strategic / Financial Policy",
+      "source_section": "Document A",
+      "source_text": "Lastly our strong balance sheet and liquidity position ensure that the Group will be able to maintain a strong financial profile even in the severest of market conditions.",
+      "target_text": "The Group will continue to explore selective value accretive transactions for shareholders. However, as a matter of policy, the Group will maintain its strong liquidity and financial profile and ensure that all investing activities are consistent with maintaining the current investment grade ratings.",
+      "error_description": "The Target (New Year) statement introduces a new strategic directive to 'explore selective value accretive transactions for shareholders' and explicitly states a policy to ensure all investing activities are 'consistent with maintaining the current investment grade ratings'. This is an addition to the Group's stated financial and investment strategy.",
+      "correction_needed": "Evaluate the Group's M&A pipeline and capital allocation strategy in light of this new directive. Monitor adherence to the investment grade rating policy and its potential impact on financial flexibility and shareholder returns.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "CKI",
+      "target_text": "NOT FOUND",
+      "error_description": "Stock code mismatch: CKI not found in target",
+      "correction_needed": "Should be: CKI",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "CKHH",
+      "target_text": "NOT FOUND",
+      "error_description": "Stock code mismatch: CKHH not found in target",
+      "correction_needed": "Should be: CKHH",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "1 January 2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 1 January 2024 not found in target",
+      "correction_needed": "Should be: 1 January 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 2025 not found in target",
+      "correction_needed": "Should be: 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "first half of 2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: first half of 2025 not found in target",
+      "correction_needed": "Should be: first half of 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "third quarter of the year",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: third quarter of the year not found in target",
+      "correction_needed": "Should be: third quarter of the year",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "early 2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: early 2024 not found in target",
+      "correction_needed": "Should be: early 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "Thursday, 12 June 2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: Thursday, 12 June 2025 not found in target",
+      "correction_needed": "Should be: Thursday, 12 June 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2035 to 2044",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 2035 to 2044 not found in target",
+      "correction_needed": "Should be: 2035 to 2044",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "13 December 2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 13 December 2024 not found in target",
+      "correction_needed": "Should be: 13 December 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "31 December 2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 31 December 2024 not found in target",
+      "correction_needed": "Should be: 31 December 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 2024 not found in target",
+      "correction_needed": "Should be: 2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023-2024",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 2023-2024 not found in target",
+      "correction_needed": "Should be: 2023-2024",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "Wednesday, 28 May 2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: Wednesday, 28 May 2025 not found in target",
+      "correction_needed": "Should be: Wednesday, 28 May 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "20 March 2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 20 March 2025 not found in target",
+      "correction_needed": "Should be: 20 March 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "21 March 2025",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 21 March 2025 not found in target",
+      "correction_needed": "Should be: 21 March 2025",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "Beyond 2044",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: Beyond 2044 not found in target",
+      "correction_needed": "Should be: Beyond 2044",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2030 to 2034",
+      "target_text": "{'mid-2023', 'In 2029 to 2033', '2033', 'Wednesday, 29 May 2024', 'In 2028', 'July', '31 December 2022', 'In 2025', '14 December 2023', 'In 2027', '2022', '2020', '2018', 'Beyond 2043', '2021', '2 January 2024', 'fourth quarter of 2023', 'third quarter', '1 April 2024', 'February 2024', 'In 2024', '2030', 'Thursday, 13 June 2024', '2050', '21 March 2024', 'first quarter of 2024', '2027', 'In 2026', 'In 2034 to 2043'}",
+      "error_description": "Date mismatch: 2030 to 2034 not found in target",
+      "correction_needed": "Should be: 2030 to 2034",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule International Accounting Standard 17 “Leases” (“IAS 17”)",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: International Accounting Standard 17 “Leases” (“IAS 17”) not found in target",
+      "correction_needed": "Should be: International Accounting Standard 17 “Leases” (“IAS 17”)",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Corporate Sustainability Disclosure Directive",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: Corporate Sustainability Disclosure Directive not found in target",
+      "correction_needed": "Should be: Corporate Sustainability Disclosure Directive",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule International Financial Reporting Standards",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: International Financial Reporting Standards not found in target",
+      "correction_needed": "Should be: International Financial Reporting Standards",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule IAS 17 basis (“Pre-IFRS 16 basis”)",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: IAS 17 basis (“Pre-IFRS 16 basis”) not found in target",
+      "correction_needed": "Should be: IAS 17 basis (“Pre-IFRS 16 basis”)",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule IFRS 16 basis (“Post-IFRS 16 basis”)",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: IFRS 16 basis (“Post-IFRS 16 basis”) not found in target",
+      "correction_needed": "Should be: IFRS 16 basis (“Post-IFRS 16 basis”)",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule Hong Kong Financial Reporting Standards",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: Hong Kong Financial Reporting Standards not found in target",
+      "correction_needed": "Should be: Hong Kong Financial Reporting Standards",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule International Financial Reporting Standard 16 “Leases” (“IFRS 16”)",
+      "target_text": "{'IAS 17', 'HKFRS 16', 'HKAS 17', 'IFRS 16'}",
+      "error_description": "Rule number mismatch: International Financial Reporting Standard 16 “Leases” (“IFRS 16”) not found in target",
+      "correction_needed": "Should be: International Financial Reporting Standard 16 “Leases” (“IFRS 16”)",
+      "confidence": "HIGH"
+    }
+  ]
+}

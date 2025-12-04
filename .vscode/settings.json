@@ -1,0 +1,8 @@
+{
+    "python.analysis.extraPaths": ["./"],
+    "python.autoComplete.extraPaths": ["./"],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "none",
+        "reportMissingModuleSource": "none"
+    }
+}

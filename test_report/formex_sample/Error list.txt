@@ -1,0 +1,11 @@
+### Error Document vs Correct Chinese:
+The error-filled Chinese document had these mistakes:
+1. **Stock Code**: 333 → 3333 ✓
+2. **Rule**: 13.10 → 13.09 ✓  
+3. **Litigation count**: 1,602 → 1,601 ✓
+4. **Litigation date**: 2024年6月 → 2023年5月 ✓
+5. **Litigation amount currency**: 港幣 → 人民幣 ✓
+6. **Unpaid debt date**: 2023年6月末 → 2023年5月末 ✓
+7. **Commercial bills amount**: 港幣3,454.18元 → 人民幣2,454.18億元 ✓
+8. **Trading suspension year**: 二零二三年 → 二零二二年 ✓
+9. **Typos fixed**: 集糰→集團, 許家印先生生→許家印先生, duplicate 月 removed ✓

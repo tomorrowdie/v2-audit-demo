@@ -1,0 +1,174 @@
+{
+  "timestamp": "2025-11-30T22:07:08.022921",
+  "summary": {
+    "total_risks": 16,
+    "critical_count": 11,
+    "warning_count": 5,
+    "source_doc_size": 773,
+    "target_doc_size": 2431,
+    "source_sections": 2,
+    "target_sections": 2
+  },
+  "risk_items": [
+    {
+      "risk_level": "WARNING",
+      "category": "Entity / Financial",
+      "source_section": "Document A",
+      "source_text": "（股份代號： 333 ）",
+      "target_text": "(Stock Code: 3333)",
+      "error_description": "The stock code has changed from 333 to 3333.",
+      "correction_needed": "Verify the correct stock code for China Evergrande Group.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Regulatory",
+      "source_section": "Document A",
+      "source_text": "《香港聯合交易所有限公司證券上市規則》第 13.10 條",
+      "target_text": "Rule 13.09 of the Rules Governing the Listing of Securities o n The Stock Exchange of Hong Kong Limited.",
+      "error_description": "The referenced Listing Rule has changed from 13.10 to 13.09.",
+      "correction_needed": "Confirm the correct Listing Rule applicable to this announcement.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial / Date",
+      "source_section": "Document A",
+      "source_text": "截至 2024 年 6月末",
+      "target_text": "As of the end of May 2023",
+      "error_description": "The reporting date for material litigation has changed significantly from end of June 2024 to end of May 2023.",
+      "correction_needed": "Clarify the correct reporting period for the litigation data.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Quantity",
+      "source_section": "Document A",
+      "source_text": "1,602件",
+      "target_text": "1,601 pending litigation cases",
+      "error_description": "The number of pending litigation cases has changed from 1,602 to 1,601.",
+      "correction_needed": "Verify the correct number of pending litigation cases.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial / Amount / Currency",
+      "source_section": "Document A",
+      "source_text": "標的金額總額累計約港幣 3,829.3億 元",
+      "target_text": "the total amount involved was approximately RMB382.94 billion",
+      "error_description": "The total amount involved in litigation has changed from approximately HKD 382.93 billion to approximately RMB 382.94 billion. This is a change in both currency and the numerical value.",
+      "correction_needed": "Clarify the correct currency and total amount involved in litigation.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Financial / Date",
+      "source_section": "Document A",
+      "source_text": "截至 2023 年 6月末",
+      "target_text": "As of the end of May 2023",
+      "error_description": "The reporting date for unpaid debts due has changed from end of June 2023 to end of May 2023.",
+      "correction_needed": "Clarify the correct reporting period for unpaid debts due.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Financial / Amount / Currency",
+      "source_section": "Document A",
+      "source_text": "恒大地產逾期商票累計約港幣 3,454.18 元",
+      "target_text": "Hengda Real Estate ’s overdue commercial bills amounted to appr oximately RMB245.418 billion",
+      "error_description": "The amount of overdue commercial bills has changed drastically from approximately HKD 3,454.18 to approximately RMB 245.418 billion. This is a significant change in both currency and magnitude, with the source amount appearing unusually low.",
+      "correction_needed": "Immediately verify the correct amount and currency for overdue commercial bills. The source amount seems to be a potential typo or unit error.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Market / Date",
+      "source_section": "Document A",
+      "source_text": "本公司的股份由二零二 三年三月二十一日上午九時起停止買賣。",
+      "target_text": "Trading in the shares of the Company has been suspended since 9:00 a.m. on 21 March 2022.",
+      "error_description": "The share trading suspension date has changed from 21 March 2023 to 21 March 2022, a difference of one year.",
+      "correction_needed": "Verify the correct share trading suspension date.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "WARNING",
+      "category": "Governance",
+      "source_section": "Document A",
+      "source_text": "獨立非執行董事為周承炎先生、何琦先生及謝紅希女士。",
+      "target_text": "independent non-executive directors are Mr. Chau Shing Yim, David, Mr. He Qi and Ms. Xie Hongxi.",
+      "error_description": "The English name/alias 'David' has been added for Independent Non-Executive Director Mr. Chau Shing Yim in the target document. This is an update to a director's identification.",
+      "correction_needed": "Verify the official registered name or preferred English name of Mr. Chau Shing Yim with company records and ensure consistency across all official documents.",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Stock Code",
+      "source_text": "333",
+      "target_text": "{'3333'}",
+      "error_description": "Stock code mismatch: 333 not found in target",
+      "correction_needed": "Should be: 333",
+      "confidence": "HIGH"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2024 年 6 月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2024 年 6 月末 not found in target",
+      "correction_needed": "Should be: 2024 年 6 月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "二零二三年三月二十一日",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 二零二三年三月二十一日 not found in target",
+      "correction_needed": "Should be: 二零二三年三月二十一日",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 5 月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 5 月末 not found in target",
+      "correction_needed": "Should be: 2023 年 5 月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 6 月 30 日",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 6 月 30 日 not found in target",
+      "correction_needed": "Should be: 2023 年 6 月 30 日",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Date",
+      "source_text": "2023 年 6 月末",
+      "target_text": "{'30 June 2023', 'end of May 2023', '21 March 2022'}",
+      "error_description": "Date mismatch: 2023 年 6 月末 not found in target",
+      "correction_needed": "Should be: 2023 年 6 月末",
+      "confidence": "MEDIUM"
+    },
+    {
+      "risk_level": "CRITICAL",
+      "category": "Entity",
+      "source_section": "Regulation",
+      "source_text": "Rule 13.10",
+      "target_text": "{'Part XIVA of the Securities and Futures Ordinance (Chapter 571 of the Laws of Hong Kong)', 'Rule 13.09'}",
+      "error_description": "Rule number mismatch: 13.10 not found in target",
+      "correction_needed": "Should be: 13.10",
+      "confidence": "HIGH"
+    }
+  ]
+}

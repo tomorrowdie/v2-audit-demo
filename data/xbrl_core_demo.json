@@ -1,0 +1,224 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "standard": "IFRS",
+    "description": "Phase 8C PoC — Core XBRL concept dictionary for AI-assisted financial tagging.",
+    "designed_for": "CPA partner review & expansion. This file is the single source of truth for concept tagging.",
+    "last_updated": "2026-02-19",
+    "coverage_note": "This template covers the ~15 most common income statement and balance sheet line items. The full IFRS taxonomy has ~8,000 concepts. Work with your CPA partner to expand this list per your client's reporting standards (HKFRS, IFRS, US-GAAP).",
+    "how_to_expand": [
+      "1. Add a new entry under 'concepts' with the IFRS/GAAP concept ID as the key.",
+      "2. Fill in: label (primary English label), section, type, and aliases.",
+      "3. Aliases are critical — include all common variations your clients use (e.g. 'Turnover' for Revenue).",
+      "4. Restart the app. xbrl_engine.py will pick up changes automatically (no cache on disk)."
+    ]
+  },
+
+  "concepts": {
+
+    "_comment_income_statement": "=== INCOME STATEMENT (P&L) ===",
+
+    "ifrs-full:Revenue": {
+      "label": "Revenue",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Turnover", "Net Revenue", "Sales", "Net Sales",
+        "Total Revenue", "Revenue from Contracts with Customers",
+        "Service Revenue", "Product Revenue"
+      ]
+    },
+
+    "ifrs-full:CostOfSales": {
+      "label": "Cost of Sales",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Cost of Goods Sold", "COGS", "Cost of Revenue",
+        "Direct Costs", "Cost of Services"
+      ]
+    },
+
+    "ifrs-full:GrossProfit": {
+      "label": "Gross Profit",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Gross Margin", "Gross Income"
+      ]
+    },
+
+    "ifrs-full:DistributionCosts": {
+      "label": "Distribution Costs",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Selling Expenses", "Sales & Marketing", "Selling & Distribution"
+      ]
+    },
+
+    "ifrs-full:AdministrativeExpense": {
+      "label": "Administrative Expenses",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "General & Administrative", "G&A", "Admin Costs",
+        "Administrative Costs", "Overhead"
+      ]
+    },
+
+    "ifrs-full:ProfitLossFromOperatingActivities": {
+      "label": "Operating Profit",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "EBIT", "Operating Income", "Operating Profit/Loss",
+        "Profit from Operations", "Operating Earnings"
+      ]
+    },
+
+    "ifrs-full:FinanceCosts": {
+      "label": "Finance Costs",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Interest Expense", "Borrowing Costs", "Finance Expense",
+        "Net Interest Expense"
+      ]
+    },
+
+    "ifrs-full:IncomeTaxExpense": {
+      "label": "Income Tax Expense",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Tax Expense", "Income Tax", "Taxation", "Tax Charge",
+        "Current Tax", "Deferred Tax Expense"
+      ]
+    },
+
+    "ifrs-full:ProfitLoss": {
+      "label": "Net Profit / Loss",
+      "section": "Income Statement",
+      "type": "monetary",
+      "aliases": [
+        "Net Income", "Net Profit", "Profit After Tax", "PAT",
+        "Net Earnings", "Profit for the Year", "Profit for the Period",
+        "Bottom Line", "Net Loss"
+      ]
+    },
+
+    "_comment_balance_sheet": "=== BALANCE SHEET ===",
+
+    "ifrs-full:Assets": {
+      "label": "Total Assets",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Total Assets", "Assets Total"
+      ]
+    },
+
+    "ifrs-full:NoncurrentAssets": {
+      "label": "Non-Current Assets",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Fixed Assets", "Long-term Assets", "Non-current Assets",
+        "Property Plant and Equipment", "PP&E"
+      ]
+    },
+
+    "ifrs-full:CurrentAssets": {
+      "label": "Current Assets",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Current Assets", "Short-term Assets"
+      ]
+    },
+
+    "ifrs-full:CashAndCashEquivalents": {
+      "label": "Cash and Cash Equivalents",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Cash", "Cash & Cash Equivalents", "Cash and Bank Balances",
+        "Cash at Bank", "Bank Balances"
+      ]
+    },
+
+    "ifrs-full:Liabilities": {
+      "label": "Total Liabilities",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Total Liabilities", "Total Debt", "Liabilities Total"
+      ]
+    },
+
+    "ifrs-full:CurrentLiabilities": {
+      "label": "Current Liabilities",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Current Liabilities", "Short-term Liabilities",
+        "Current Obligations"
+      ]
+    },
+
+    "ifrs-full:NoncurrentLiabilities": {
+      "label": "Non-Current Liabilities",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Long-term Liabilities", "Non-current Liabilities",
+        "Long-term Debt", "Non-current Borrowings"
+      ]
+    },
+
+    "ifrs-full:Equity": {
+      "label": "Total Equity",
+      "section": "Balance Sheet",
+      "type": "monetary",
+      "aliases": [
+        "Total Equity", "Shareholders' Equity", "Stockholders' Equity",
+        "Net Assets", "Equity Attributable to Owners",
+        "Owners' Equity", "Capital and Reserves"
+      ]
+    },
+
+    "_comment_cash_flow": "=== CASH FLOW STATEMENT ===",
+
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities": {
+      "label": "Net Cash from Operating Activities",
+      "section": "Cash Flow",
+      "type": "monetary",
+      "aliases": [
+        "Cash from Operations", "Operating Cash Flow",
+        "Net Cash Generated from Operations",
+        "Cash Generated from Operating Activities"
+      ]
+    },
+
+    "ifrs-full:CashFlowsFromUsedInInvestingActivities": {
+      "label": "Net Cash from Investing Activities",
+      "section": "Cash Flow",
+      "type": "monetary",
+      "aliases": [
+        "Cash from Investing", "Investing Cash Flow",
+        "Net Cash Used in Investing Activities"
+      ]
+    },
+
+    "ifrs-full:CashFlowsFromUsedInFinancingActivities": {
+      "label": "Net Cash from Financing Activities",
+      "section": "Cash Flow",
+      "type": "monetary",
+      "aliases": [
+        "Cash from Financing", "Financing Cash Flow",
+        "Net Cash from Financing Activities"
+      ]
+    }
+  }
+}

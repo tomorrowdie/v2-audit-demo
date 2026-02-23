@@ -1,48 +1,13 @@
-# =============================================================================
-# Enterprise Audit Platform — Pinned Requirements
-# Python 3.11  |  Last verified: 2026-02-19
-#
-# Install:  pip install -r requirements.txt
-# Note:     rapidfuzz must be installed manually if not present:
-#               pip install rapidfuzz==3.14.3
-# =============================================================================
-
-# --- Core Application ---
-streamlit==1.50.0
-python-dotenv==1.1.1
-
-# --- AI Framework ---
-langchain==1.2.10
-langchain-core==1.2.13
-langchain-text-splitters==1.1.0
-langchain-community==0.4.1
-
-# --- Model Providers ---
-langchain-openai==1.1.9            # DashScope (Alibaba Qwen) + OpenAI
-langchain-google-genai==4.2.0     # Google Gemini
-langchain-anthropic==0.3.22       # Anthropic Claude
-langchain-huggingface==1.2.0      # Local embedding models
-dashscope==1.25.12                # Alibaba DashScope SDK
-
-# --- Security (BYOK Vault) ---
-cryptography==44.0.2              # Fernet AES encryption for local credential vault
-
-# --- Vector Database & Hybrid Search ---
-faiss-cpu==1.12.0
-sentence-transformers==5.1.2
-rank-bm25==0.2.2
-
-# --- Document Processing ---
-PyPDF2==3.0.1
-PyMuPDF==1.26.6                   # Page rendering + text extraction + table detection
-
-# --- Agentic AI ---
-langgraph==1.0.8
-pydantic==2.12.3
-typing_extensions==4.15.0
-
-# --- Data ---
-pandas==2.3.3
-
-# --- XBRL-lite Engine (Phase 8C) ---
-rapidfuzz==3.14.3                 # Local fuzzy matching — zero API cost
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+dashscope
+faiss-cpu
+pdf2docx
+pymupdf
+rapidfuzz
+pandas
+PyPDF2
+python-docx

@@ -290,14 +290,33 @@ OUTPUT FORMAT:
 def _parse_json_response(content: str) -> list:
     """
     Robustly extract a JSON array from an LLM response string.
-    Handles markdown code fences and minor extraneous text around the JSON.
-    Raises ValueError if no parseable JSON array is found.
+
+    Pre-sanitisation runs unconditionally before any parse attempt, stripping
+    the leading BOM, whitespace, and markdown code fences that many models
+    (Qwen, GPT-4, Gemini) add even when instructed not to.
+
+    Parsing strategy (applied in order):
+      1. Direct json.loads() — ideal: model returned clean JSON.
+      2. Extract the body of any residual ```json … ``` fence.
+      3. Greedy scan for the outermost [...] in the text.
+         (Greedy * ensures nested arrays don't truncate the match.)
+      4. Last-resort: bare single-object {…} wrapped in a list.
+
+    Raises ValueError if no parseable JSON array can be recovered.
     """
     import re
 
+    # ── Explicit pre-sanitisation ────────────────────────────────────────────
+    # Strip BOM, then outer whitespace/newlines.
+    content = content.lstrip("\ufeff").strip()
+    # Remove leading ```json or ``` fence marker (and optional trailing newline).
+    content = re.sub(r"^```(?:json)?\s*\n?", "", content, flags=re.IGNORECASE)
+    # Remove trailing ``` fence marker (and optional leading whitespace/newline).
+    content = re.sub(r"\n?\s*```\s*$", "", content)
+    # Final strip after fence removal.
     content = content.strip()
 
-    # 1. Direct parse — ideal case: model returned clean JSON
+    # 1. Direct parse — model returned clean JSON after sanitisation
     try:
         result = json.loads(content)
         if isinstance(result, list):
@@ -310,7 +329,7 @@ def _parse_json_response(content: str) -> list:
     except json.JSONDecodeError:
         pass
 
-    # 2. Strip ```json ... ``` fences
+    # 2. Residual fence — body of any remaining ```json ... ``` block
     fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", content, re.IGNORECASE)
     if fence_match:
         try:
@@ -320,13 +339,25 @@ def _parse_json_response(content: str) -> list:
         except json.JSONDecodeError:
             pass
 
-    # 3. Find the first JSON array anywhere in the text
-    array_match = re.search(r"(\[[\s\S]*?\])", content)
+    # 3. Greedy outermost array — captures full array including nested brackets.
+    #    Non-greedy (*?) stops at the first ] in a nested structure;
+    #    greedy (*) correctly matches first [ to the last ] in the string.
+    array_match = re.search(r"\[([\s\S]*)\]", content)
     if array_match:
         try:
-            result = json.loads(array_match.group(1))
+            result = json.loads("[" + array_match.group(1) + "]")
             if isinstance(result, list):
                 return result
+        except json.JSONDecodeError:
+            pass
+
+    # 4. Bare single object — LLM returned {...} without array wrapper
+    obj_match = re.search(r"\{[\s\S]*\}", content)
+    if obj_match:
+        try:
+            result = json.loads(obj_match.group(0))
+            if isinstance(result, dict):
+                return [result]
         except json.JSONDecodeError:
             pass
 

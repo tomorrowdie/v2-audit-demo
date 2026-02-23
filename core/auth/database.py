@@ -181,6 +181,29 @@ class VaultDatabase:
                 "ON usage_log(model_provider, model_name);"
             )
 
+            # ------------------------------------------------------------------
+            # V9: Extracted Drafts — versioned human-in-the-loop edits
+            # ------------------------------------------------------------------
+            conn.execute("""
+                CREATE TABLE IF NOT EXISTS extracted_drafts (
+                    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+                    document_id     TEXT    NOT NULL,
+                    page_number     INTEGER NOT NULL,
+                    version_type    TEXT    NOT NULL
+                                    CHECK(version_type IN ('ai_raw', 'human_edited')),
+                    content_json    TEXT    NOT NULL,
+                    notes           TEXT    DEFAULT '',
+                    saved_at        TEXT    DEFAULT (datetime('now')),
+                    saved_by        TEXT    DEFAULT 'dev_admin',
+                    UNIQUE(document_id, page_number, version_type)
+                        ON CONFLICT REPLACE
+                );
+            """)
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_drafts_doc "
+                "ON extracted_drafts(document_id, page_number);"
+            )
+
             conn.commit()
 
     def _connect(self) -> sqlite3.Connection:
@@ -593,3 +616,91 @@ class VaultDatabase:
                 (session_id,),
             ).fetchone()
         return dict(row) if row else {"total_tokens": 0, "total_cost": 0.0}
+
+    # -- V9: Extracted Drafts CRUD ------------------------------------------
+
+    def save_draft(
+        self,
+        document_id: str,
+        page_number: int,
+        version_type: str,
+        line_items: list | dict,
+        notes: str = "",
+        saved_by: str = "dev_admin",
+    ) -> None:
+        """
+        Upsert a draft for a single page.
+
+        version_type must be 'ai_raw' or 'human_edited'.
+        line_items accepts either:
+          - list  → Table mode (list of line-item dicts)
+          - dict  → Prose mode ({"_type": "prose", "text": "..."})
+        The UNIQUE(document_id, page_number, version_type) constraint uses
+        ON CONFLICT REPLACE, so calling this always writes the latest version.
+        """
+        now = datetime.utcnow().isoformat()
+        with self._connect() as conn:
+            conn.execute(
+                """
+                INSERT INTO extracted_drafts
+                    (document_id, page_number, version_type,
+                     content_json, notes, saved_at, saved_by)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    document_id,
+                    page_number,
+                    version_type,
+                    json.dumps(line_items, ensure_ascii=False),
+                    notes or "",
+                    now,
+                    saved_by,
+                ),
+            )
+            conn.commit()
+
+    def get_draft(
+        self,
+        document_id: str,
+        page_number: int,
+        version_type: str = "human_edited",
+    ) -> dict | None:
+        """
+        Fetch a single draft.  Returns a dict with keys:
+            line_items (list), notes (str), saved_at (str), saved_by (str)
+        or None if no matching row exists.
+        """
+        with self._connect() as conn:
+            row = conn.execute(
+                """
+                SELECT content_json, notes, saved_at, saved_by
+                FROM extracted_drafts
+                WHERE document_id = ? AND page_number = ? AND version_type = ?
+                """,
+                (document_id, page_number, version_type),
+            ).fetchone()
+        if not row:
+            return None
+        return {
+            "line_items": json.loads(row["content_json"]),
+            "notes":      row["notes"] or "",
+            "saved_at":   row["saved_at"],
+            "saved_by":   row["saved_by"],
+        }
+
+    def list_drafts_for_doc(self, document_id: str) -> list[dict]:
+        """
+        Return a summary (no content_json) of all drafts for a document,
+        ordered by page_number.  Useful for knowing which pages have been saved.
+        """
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT page_number, version_type, saved_at, saved_by
+                FROM extracted_drafts
+                WHERE document_id = ?
+                ORDER BY page_number, version_type
+                """,
+                (document_id,),
+            ).fetchall()
+        return [dict(r) for r in rows]

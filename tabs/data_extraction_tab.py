@@ -21,6 +21,7 @@ Architecture (CTO Arch Report 2026-02-19):
 import json
 import os
 import random
+from datetime import datetime as _dt
 
 import pandas as pd
 import streamlit as st
@@ -36,6 +37,18 @@ from core.xbrl_engine import (
 )
 from core.auth import auth_manager
 from core.auth.registry import build_llm
+
+try:
+    from core.export_engine import generate_audit_word_report
+    _DOCX_AVAILABLE = True
+except ImportError:
+    _DOCX_AVAILABLE = False
+
+try:
+    from core.pdf_visual_processor import VisualPDFProcessor
+    _VISUAL_PROC_AVAILABLE = True
+except ImportError:
+    _VISUAL_PROC_AVAILABLE = False
 
 # ---------------------------------------------------------------------------
 # Constants
@@ -205,6 +218,110 @@ def _run_live_extraction(
         img_path, pdf_path, page_num, "text", text_llm, paths
     )
     return result, in_tok, out_tok, text_model, "text"
+
+
+# ===========================================================================
+# V9: HITL Editor Helpers
+# ===========================================================================
+
+# Columns surfaced in the st.data_editor (order matters for display)
+_DISPLAY_COLS = ["label", "value", "unit", "period", "xbrl_concept"]
+
+
+def _items_to_df(items: list[dict]) -> pd.DataFrame:
+    """
+    Convert a line_items list into a normalised DataFrame for st.data_editor.
+
+    Missing columns are added as empty strings; all values cast to str so
+    the editor never tries to render mixed numeric / NaN types.
+    """
+    if not items:
+        return pd.DataFrame(columns=_DISPLAY_COLS)
+    df = pd.DataFrame(items)
+    for col in _DISPLAY_COLS:
+        if col not in df.columns:
+            df[col] = ""
+    return df[_DISPLAY_COLS].fillna("").astype(str)
+
+
+def _format_page_as_text(
+    doc_name: str,
+    page_num: int,
+    title: str,
+    items: list[dict],
+    notes: str,
+    version: str = "AI Raw",
+    mode: str = "table",
+    prose_text: str = "",
+) -> str:
+    """
+    Render extracted (or human-edited) content as clean plain text.
+
+    mode='table'  → columnar layout from items list.
+    mode='prose'  → prose_text rendered verbatim.
+
+    Suitable for direct paste into Word or InDesign's 'Place' command.
+    """
+    sep  = "─" * 72
+    head = "=" * 72
+
+    parts = [
+        head,
+        f"  {doc_name}  —  Page {page_num}",
+        f"  {title}",
+        head,
+        "",
+    ]
+
+    if mode == "prose":
+        if prose_text.strip():
+            parts += prose_text.splitlines()
+        else:
+            parts.append("(No prose content entered for this page)")
+    else:
+        if items:
+            max_w = max((len(str(i.get("label", ""))) for i in items), default=10)
+            col_w = max(max_w + 2, 28)
+            parts += [
+                f"{'Label':<{col_w}}  {'Value':<22}  {'Unit':<8}  {'Period'}",
+                sep,
+            ]
+            for item in items:
+                parts.append(
+                    f"{str(item.get('label','')):<{col_w}}"
+                    f"  {str(item.get('value','')):<22}"
+                    f"  {str(item.get('unit','')):<8}"
+                    f"  {str(item.get('period',''))}"
+                )
+        else:
+            parts.append("(No line items extracted for this page)")
+
+    parts.append("")
+    if notes.strip():
+        parts += ["Auditor Notes:", sep[:40], notes.strip(), ""]
+
+    parts += [
+        sep,
+        f"Generated : {_dt.utcnow().strftime('%Y-%m-%d %H:%M UTC')}",
+        f"Version   : {version}",
+    ]
+    return "\n".join(parts)
+
+
+def _detect_default_mode(res: dict) -> str:
+    """
+    Infer the best default editing mode from a single AI extraction result.
+
+    Returns 'prose' when:
+      - The result contains a non-empty 'text_block' or 'prose_text' field.
+      - The line_items list is empty (nothing structured was extracted).
+    Returns 'table' otherwise.
+    """
+    if res.get("text_block") or res.get("prose_text"):
+        return "prose"
+    if not res.get("line_items"):
+        return "prose"
+    return "table"
 
 
 # ===========================================================================
@@ -467,10 +584,23 @@ def render_data_extraction_tab(
         st.session_state["dex_results"]      = results
         st.session_state["dex_result_range"] = (start_page, end_page)
         st.session_state["dex_result_doc"]   = selected_name
+
+        # Auto-save ai_raw versions to vault.db so auditors can restore
+        # their session even after a browser refresh or server restart.
+        for _pn, _res in results.items():
+            auth_manager.db.save_draft(
+                document_id=selected_doc["id"],
+                page_number=_pn,
+                version_type="ai_raw",
+                line_items=_res.get("line_items", []),
+                notes="",
+                saved_by=_USER_ID,
+            )
+
         st.rerun()
 
     # ------------------------------------------------------------------
-    # Phase D — Memory-safe Scrolling Results View
+    # Phase D — Human-in-the-Loop Results View  (V9.1)
     # ------------------------------------------------------------------
     results = st.session_state.get("dex_results")
     if not results:
@@ -487,54 +617,167 @@ def render_data_extraction_tab(
     st.markdown("---")
     st.markdown(f"#### Phase D — Results  ·  `{selected_name}`  ·  pages {start_page}–{end_page}")
 
+    doc_id = selected_doc["id"]
+
     # ---- Summary metrics ----
-    all_items = [item for res in results.values() for item in res.get("line_items", [])]
+    all_items   = [item for res in results.values() for item in res.get("line_items", [])]
     live_pages  = sum(1 for r in results.values() if r["_meta"].get("extraction_status") == "live_ok")
     error_pages = sum(1 for r in results.values() if r["_meta"].get("extraction_status") == "error")
     mock_pages  = len(results) - live_pages - error_pages
 
     stat1, stat2, stat3, stat4 = st.columns(4)
-    with stat1: st.metric("Total Pages",       len(results))
-    with stat2: st.metric("Live Extracted",    live_pages,  help="Real API calls succeeded")
-    with stat3: st.metric("Mock/Fallback",     mock_pages,  help="No API key or fallback")
-    with stat4: st.metric("Errors",            error_pages, delta_color="inverse",
+    with stat1: st.metric("Total Pages",    len(results))
+    with stat2: st.metric("Live Extracted", live_pages,  help="Real API calls succeeded")
+    with stat3: st.metric("Mock/Fallback",  mock_pages,  help="No API key or fallback")
+    with stat4: st.metric("Errors",         error_pages, delta_color="inverse",
                           help="Live call failed; mock shown")
 
     if all_items:
         stats = summarise_tagging(all_items)
         x1, x2, x3 = st.columns(3)
-        with x1: st.metric("Line Items",   stats["total"])
-        with x2: st.metric("XBRL Tagged",  stats["tagged"])
-        with x3: st.metric("Coverage",     f"{stats['coverage_pct']}%")
+        with x1: st.metric("Line Items",  stats["total"])
+        with x2: st.metric("XBRL Tagged", stats["tagged"])
+        with x3: st.metric("Coverage",    f"{stats['coverage_pct']}%")
         st.caption(
             "**XBRL tagging via rapidfuzz** — local, zero API cost. "
             "Add aliases to `data/xbrl_core_demo.json` to improve coverage."
         )
 
-    # Download All
-    st.download_button(
-        label="⬇️ Download All Pages (JSON)",
-        data=json.dumps(
-            {
-                "_export_meta": {
-                    "document": selected_name,
-                    "pages":    f"{start_page}–{end_page}",
-                    "live_pages": live_pages,
-                    "total_line_items": len(all_items),
+    # ---- Auto-Pour (moved before export so draft state is ready) ----
+    # Guard: only initialise if the key is absent (preserves in-progress edits).
+    # Priority: human_edited DB draft → detect mode from AI result → ai_raw.
+    for _pn, _res in results.items():
+        _edit_key  = f"dex_edit_{_pn}"
+        _notes_key = f"dex_notes_{_pn}"
+        _mode_key  = f"dex_mode_{_pn}"
+        _prose_key = f"dex_prose_{_pn}"
+
+        if _edit_key not in st.session_state:
+            _db_draft = auth_manager.db.get_draft(doc_id, _pn, "human_edited")
+            if _db_draft:
+                _content = _db_draft["line_items"]  # may be list or dict
+                if isinstance(_content, dict) and _content.get("_type") == "prose":
+                    st.session_state[_mode_key]  = "prose"
+                    st.session_state[_prose_key] = _content.get("text", "")
+                    st.session_state[_edit_key]  = []
+                else:
+                    st.session_state[_mode_key]  = "table"
+                    st.session_state[_edit_key]  = _content if isinstance(_content, list) else []
+                    st.session_state[_prose_key] = ""
+                st.session_state[_notes_key]                = _db_draft.get("notes", "")
+                st.session_state[f"dex_edit_source_{_pn}"] = "db_restored"
+            else:
+                _def_mode = _detect_default_mode(_res)
+                st.session_state[_mode_key]                 = _def_mode
+                st.session_state[_edit_key]                 = list(_res.get("line_items", []))
+                st.session_state[_prose_key]                = _res.get(
+                    "text_block", _res.get("prose_text", "")
+                )
+                st.session_state[_notes_key]                = ""
+                st.session_state[f"dex_edit_source_{_pn}"] = "ai_raw"
+
+    # ---- Build page-draft list for bulk exports (uses post-Auto-Pour state) ----
+    _page_drafts = [
+        {
+            "page_number": pn,
+            "title":       results[pn].get("title", f"Page {pn}"),
+            "content": (
+                st.session_state.get(f"dex_edit_{pn}", results[pn].get("line_items", []))
+                if st.session_state.get(f"dex_mode_{pn}", "table") == "table"
+                else {
+                    "_type": "prose",
+                    "text":  st.session_state.get(
+                        f"dex_prose_widget_{pn}",
+                        st.session_state.get(f"dex_prose_{pn}", ""),
+                    ),
+                }
+            ),
+            "notes": st.session_state.get(
+                f"dex_notes_widget_{pn}",
+                st.session_state.get(f"dex_notes_{pn}", ""),
+            ),
+        }
+        for pn in sorted(results.keys())
+    ]
+
+    # ---- Bulk export buttons ----
+    dl_c1, dl_c2, dl_c3 = st.columns(3)
+
+    with dl_c1:
+        st.download_button(
+            label="⬇️ Download All Pages (JSON)",
+            data=json.dumps(
+                {
+                    "_export_meta": {
+                        "document":         selected_name,
+                        "pages":            f"{start_page}–{end_page}",
+                        "live_pages":       live_pages,
+                        "total_line_items": len(all_items),
+                    },
+                    "pages": {str(pn): res for pn, res in sorted(results.items())},
                 },
-                "pages": {str(pn): res for pn, res in sorted(results.items())},
-            },
-            indent=2, ensure_ascii=False,
-        ),
-        file_name=f"extraction_{selected_doc['id']}_p{start_page:03d}-p{end_page:03d}.json",
-        mime="application/json",
-        key="dex_download_all_btn",
-    )
+                indent=2, ensure_ascii=False,
+            ),
+            file_name=f"extraction_{doc_id}_p{start_page:03d}-p{end_page:03d}.json",
+            mime="application/json",
+            key="dex_download_all_btn",
+        )
+
+    with dl_c2:
+        all_txt = ("\n\n" + "=" * 72 + "\n\n").join(
+            _format_page_as_text(
+                selected_name,
+                d["page_number"],
+                d["title"],
+                d["content"] if isinstance(d["content"], list) else [],
+                d["notes"],
+                version=(
+                    "Human-Edited"
+                    if st.session_state.get(f"dex_edit_source_{d['page_number']}") == "saved"
+                    else "AI Raw"
+                ),
+                mode=st.session_state.get(f"dex_mode_{d['page_number']}", "table"),
+                prose_text=(
+                    d["content"].get("text", "")
+                    if isinstance(d["content"], dict) else ""
+                ),
+            )
+            for d in _page_drafts
+        )
+        st.download_button(
+            label="📄 Export All Pages (.txt)",
+            data=all_txt,
+            file_name=f"extraction_{doc_id}_p{start_page:03d}-p{end_page:03d}.txt",
+            mime="text/plain",
+            key="dex_download_all_txt_btn",
+        )
+
+    with dl_c3:
+        if _DOCX_AVAILABLE:
+            try:
+                _docx_bytes = generate_audit_word_report(
+                    _page_drafts, doc_title=selected_name
+                )
+                st.download_button(
+                    label="📝 Export All Pages (.docx)",
+                    data=_docx_bytes,
+                    file_name=f"extraction_{doc_id}_p{start_page:03d}-p{end_page:03d}.docx",
+                    mime=(
+                        "application/vnd.openxmlformats-officedocument"
+                        ".wordprocessingml.document"
+                    ),
+                    key="dex_download_all_docx_btn",
+                )
+            except Exception as _docx_err:
+                st.warning(f"⚠️ Word export error: {_docx_err}")
+        else:
+            st.info("📝 Word export: add `python-docx` to requirements.txt")
 
     st.markdown("---")
     st.caption(
-        f"Scroll through {len(results)} page(s). "
-        "Images are streamed from disk on-demand — memory-safe for large batches."
+        f"Scroll through {len(results)} page(s).  "
+        "Images streamed from disk — memory-safe for large batches.  "
+        "**Switch modes freely (📊 Table / 📝 Prose), then 💾 Save Version.**"
     )
 
     # ---- Scrolling card view ----
@@ -542,14 +785,13 @@ def render_data_extraction_tab(
         for pn in sorted(results.keys()):
             res    = results[pn]
             meta   = res.get("_meta", {})
-            ptype  = meta.get("page_type_routed", "text")
             status = meta.get("extraction_status", "mock")
             img_path = (
                 os.path.join(pages_dir, f"page_{pn:03d}.png")
                 if pages_dir else ""
             )
 
-            # Header badge
+            # Extraction status badge
             if status == "live_ok":
                 model_badge = f"✅ Live · `{meta.get('extraction_method', 'llm')}`"
             elif status == "error":
@@ -557,52 +799,274 @@ def render_data_extraction_tab(
             else:
                 model_badge = "⚠️ Mock data"
 
+            # Editor persistence badge
+            edit_source = st.session_state.get(f"dex_edit_source_{pn}", "ai_raw")
+            if edit_source == "saved":
+                edit_badge = " · ✅ Saved"
+            elif edit_source == "db_restored":
+                edit_badge = " · 📂 Restored"
+            else:
+                edit_badge = ""
+
             with st.expander(
-                f"Page {pn}  ·  {res.get('title', 'Extracted Data')}  ·  {model_badge}",
+                f"Page {pn}  ·  {res.get('title', 'Extracted Data')}  ·  {model_badge}{edit_badge}",
                 expanded=(pn == start_page),
             ):
-                col_img, col_data = st.columns([1, 1])
+                col_img, col_editor = st.columns([2, 3])
 
+                # ── Left: page image ──────────────────────────────────────
                 with col_img:
                     st.markdown("**Page Image**")
                     if img_path and os.path.exists(img_path):
-                        st.image(img_path, caption=f"Page {pn}", use_container_width=True)
+                        # Read as bytes so Streamlit streams directly from the vault
+                        # path regardless of its static-file allow-list — fixes the
+                        # "image only appears on export" bug on Zeabur.
+                        with open(img_path, "rb") as _f:
+                            _img_bytes = _f.read()
+                        st.image(_img_bytes, caption=f"Page {pn}", use_container_width=True)
                     else:
-                        st.info(
-                            f"Page {pn} image not rendered. "
-                            "Go to Visual Lab → select this document → render pages."
+                        st.warning(f"⚠️ Page {pn} image not rendered.")
+                        _pdf_path = (paths or {}).get("original_pdf", "")
+                        if (
+                            _pdf_path and os.path.exists(_pdf_path)
+                            and pages_dir
+                            and _VISUAL_PROC_AVAILABLE
+                        ):
+                            if st.button(
+                                "🖼️ Render This Page Now",
+                                key=f"dex_render_page_{pn}",
+                                help="Renders just this page to a PNG using PyMuPDF.",
+                            ):
+                                try:
+                                    with st.spinner(f"Rendering page {pn}…"):
+                                        with open(_pdf_path, "rb") as _pf:
+                                            _pdf_bytes = _pf.read()
+                                        _vproc = VisualPDFProcessor(_pdf_bytes)
+                                        _vproc.render_pages_to_disk(
+                                            output_dir=pages_dir,
+                                            start_page=pn - 1,  # 0-based, inclusive
+                                            end_page=pn,        # 0-based, exclusive
+                                        )
+                                    # Keep library's rendered-page count accurate
+                                    _rendered_count = sum(
+                                        1 for _f in os.listdir(pages_dir)
+                                        if _f.startswith("page_") and _f.endswith(".png")
+                                    )
+                                    library_manager.mark_pages_rendered(
+                                        doc_id, _rendered_count
+                                    )
+                                    st.toast(f"✅ Page {pn} rendered successfully.")
+                                    st.rerun()
+                                except Exception as _render_err:
+                                    st.error(f"Render failed: {_render_err}")
+                        else:
+                            st.info(
+                                "Go to Visual Lab → select this document → render pages."
+                            )
+
+                # ── Right: HITL editor ────────────────────────────────────
+                with col_editor:
+                    edit_key         = f"dex_edit_{pn}"
+                    notes_key        = f"dex_notes_{pn}"
+                    editor_key       = f"dex_editor_{pn}"
+                    notes_widget_key = f"dex_notes_widget_{pn}"
+                    mode_key         = f"dex_mode_{pn}"
+                    prose_key        = f"dex_prose_{pn}"
+                    prose_widget_key = f"dex_prose_widget_{pn}"
+
+                    # Status banners
+                    if edit_source == "db_restored":
+                        st.info("📂 Previous human edits loaded from vault.")
+                    if status == "error" and meta.get("error_msg"):
+                        st.error(f"Extraction error: {meta['error_msg'][:200]}")
+                    if status != "live_ok":
+                        st.caption("⚠️ Mock data — configure an API key for live extraction.")
+
+                    # Raw AI output (collapsible reference)
+                    with st.expander("🔍 Raw AI Output (JSON)", expanded=False):
+                        st.json(res, expanded=False)
+
+                    st.markdown("**✏️ Human Review**")
+
+                    # ── Mode selector ─────────────────────────────────────
+                    # `index` only applies on first render; the widget's stored state
+                    # persists across reruns, so switching is lossless for both modes.
+                    _mode_idx = 0 if st.session_state.get(mode_key, "table") == "table" else 1
+                    _chosen   = st.radio(
+                        "Editor Mode",
+                        options=["📊 Table", "📝 Prose"],
+                        index=_mode_idx,
+                        key=f"dex_mode_radio_{pn}",
+                        horizontal=True,
+                        help="Switch freely — your data is preserved in both modes.",
+                    )
+                    current_mode = "table" if _chosen.startswith("📊") else "prose"
+                    # Sync chosen mode to canonical key (used by export + save logic)
+                    st.session_state[mode_key] = current_mode
+
+                    # ── Table mode ────────────────────────────────────────
+                    if current_mode == "table":
+                        committed_items = st.session_state.get(edit_key, [])
+                        if committed_items:
+                            pg       = summarise_tagging(committed_items)
+                            xbrl_lbl = (
+                                f"XBRL: {pg['tagged']}/{pg['total']} tagged "
+                                f"({pg['coverage_pct']}%)"
+                            )
+                            if pg["coverage_pct"] >= 80:
+                                st.success(xbrl_lbl)
+                            elif pg["tagged"] > 0:
+                                st.warning(xbrl_lbl)
+                            else:
+                                st.error(xbrl_lbl)
+
+                        df_initial = _items_to_df(st.session_state.get(edit_key, []))
+                        edited_df  = st.data_editor(
+                            df_initial,
+                            key=editor_key,
+                            num_rows="dynamic",
+                            use_container_width=True,
+                            column_config={
+                                "label": st.column_config.TextColumn(
+                                    "Label", required=True,
+                                ),
+                                "value": st.column_config.TextColumn(
+                                    "Value", required=True,
+                                ),
+                                "unit": st.column_config.SelectboxColumn(
+                                    "Unit",
+                                    options=["HKD", "USD", "GBP", "EUR", "%", "N/A"],
+                                ),
+                                "period": st.column_config.TextColumn("Period"),
+                                "xbrl_concept": st.column_config.TextColumn(
+                                    "XBRL Concept (auto)",
+                                    disabled=True,
+                                ),
+                            },
+                        )
+                        edited_prose = None  # not active in table mode
+
+                    # ── Prose mode ────────────────────────────────────────
+                    else:
+                        # Initialise widget key once so user typing survives reruns.
+                        if prose_widget_key not in st.session_state:
+                            st.session_state[prose_widget_key] = (
+                                st.session_state.get(prose_key, "")
+                            )
+                        st.text_area(
+                            "Prose Content",
+                            key=prose_widget_key,
+                            height=400,
+                            placeholder=(
+                                "Paste or type the financial narrative text here. "
+                                "e.g. 'The Group recorded revenue of HKD 1.2 billion...'"
+                            ),
+                        )
+                        edited_df    = None  # not active in prose mode
+                        edited_prose = st.session_state.get(prose_widget_key, "")
+
+                    # ── Auditor Notes (shared across both modes) ──────────
+                    if notes_widget_key not in st.session_state:
+                        st.session_state[notes_widget_key] = (
+                            st.session_state.get(notes_key, "")
+                        )
+                    st.text_area(
+                        "Auditor Notes",
+                        key=notes_widget_key,
+                        height=80,
+                        placeholder=(
+                            "e.g. Revenue figure confirmed against p.34. "
+                            "COGS appears duplicated — flagged for review."
+                        ),
+                    )
+
+                    # ── Formatted text (shared by export + copy buttons) ──
+                    page_txt = _format_page_as_text(
+                        selected_name,
+                        pn,
+                        res.get("title", "Extracted Data"),
+                        edited_df.to_dict("records") if edited_df is not None else [],
+                        st.session_state.get(notes_widget_key, ""),
+                        version="Human-Edited" if edit_source == "saved" else "AI Raw",
+                        mode=current_mode,
+                        prose_text=edited_prose or "",
+                    )
+
+                    # ── Action row: Save | .txt | Copy ────────────────────
+                    btn_c1, btn_c2, btn_c3 = st.columns(3)
+
+                    with btn_c1:
+                        if st.button(
+                            "💾 Save Version",
+                            key=f"dex_save_{pn}",
+                            type="primary",
+                            use_container_width=True,
+                        ):
+                            new_notes = st.session_state.get(notes_widget_key, "")
+                            if current_mode == "table":
+                                new_items    = edited_df.to_dict("records")
+                                save_content = new_items
+                                st.session_state[edit_key] = new_items
+                                # Reset delta state so saved items become new base
+                                st.session_state.pop(editor_key, None)
+                            else:
+                                prose_val    = st.session_state.get(prose_widget_key, "")
+                                save_content = {"_type": "prose", "text": prose_val}
+                                st.session_state[prose_key] = prose_val
+                            st.session_state[notes_key]                = new_notes
+                            st.session_state[f"dex_edit_source_{pn}"] = "saved"
+                            auth_manager.db.save_draft(
+                                document_id=doc_id,
+                                page_number=pn,
+                                version_type="human_edited",
+                                line_items=save_content,
+                                notes=new_notes,
+                                saved_by=_USER_ID,
+                            )
+                            st.toast(f"✅ Page {pn} saved to vault.")
+                            st.rerun()
+
+                    with btn_c2:
+                        st.download_button(
+                            "📄 Export .txt",
+                            data=page_txt,
+                            file_name=f"page_{pn:03d}_{doc_id[:8]}.txt",
+                            mime="text/plain",
+                            key=f"dex_dl_txt_{pn}",
+                            use_container_width=True,
                         )
 
-                with col_data:
-                    st.markdown("**Extracted & Tagged Data**")
+                    with btn_c3:
+                        # st.code has a built-in clipboard button — no JS needed.
+                        show_key = f"dex_show_copy_{pn}"
+                        if st.button(
+                            "📋 Copy Text",
+                            key=f"dex_copy_btn_{pn}",
+                            use_container_width=True,
+                        ):
+                            st.session_state[show_key] = not st.session_state.get(
+                                show_key, False
+                            )
 
-                    # Show error if live call failed
-                    if status == "error" and meta.get("error_msg"):
-                        st.error(f"Extraction failed: {meta['error_msg'][:200]}")
-
-                    # Per-page XBRL coverage
-                    page_items = res.get("line_items", [])
-                    if page_items:
-                        pg = summarise_tagging(page_items)
-                        msg = f"XBRL: {pg['tagged']}/{pg['total']} tagged ({pg['coverage_pct']}%)"
-                        if pg["coverage_pct"] >= 80:
-                            st.success(msg)
-                        elif pg["tagged"] > 0:
-                            st.warning(msg)
-                        else:
-                            st.error(f"XBRL: 0/{pg['total']} tagged — add aliases to xbrl_core_demo.json")
-
-                    if status != "live_ok":
-                        st.caption("⚠️ Mock data shown. Configure an API key to enable live extraction.")
-
-                    st.json(res, expanded=False)
+                    if st.session_state.get(f"dex_show_copy_{pn}", False):
+                        st.code(page_txt, language=None)
 
     # ---- Clear ----
     st.markdown("---")
     if st.button("🔄 Clear Results & Reset", key="dex_clear_btn"):
-        for key in (
+        # Static keys
+        for _k in (
             "dex_results", "dex_result_range", "dex_result_doc",
             "dex_classification", "dex_preflight_range", "dex_preflight_doc",
         ):
-            st.session_state.pop(key, None)
+            st.session_state.pop(_k, None)
+        # Dynamic per-page keys — editor state, notes, mode, prose, copy toggles
+        _prefixes = (
+            "dex_edit_", "dex_notes_", "dex_editor_",
+            "dex_edit_source_", "dex_show_copy_",
+            "dex_mode_", "dex_prose_",
+        )
+        for _k in list(st.session_state.keys()):
+            if _k.startswith(_prefixes):
+                st.session_state.pop(_k, None)
         st.rerun()

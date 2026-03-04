@@ -485,3 +485,84 @@ Code for `tabs/library_tab.py`, updated `app.py`, and the updated code blocks fo
     * *Idea:* Can the user choose a cheap text LLM for text-heavy pages, and a Vision LLM (Qwen-VL) for pages with complex tables? Or can the system auto-detect this?
 3.  **The XBRL Taxonomy Engine (Long-term):**
     * We want to feed standard international XBRL schemas (IFRS/GAAP) to the LLM so it learns to tag extracted data into standardized data frames automatically.
+
+
+# Phase 9 Strategy: Human-in-the-Loop Data Editor
+
+## 🎯 Objective
+We are adding a "Data Editor" panel to the 'Data Extraction' tab. This will allow auditors (Alan & Rio) to manually verify and refine AI-extracted data before exporting it to Word/InDesign.
+
+## ⛔ STOP: DO NOT WRITE ANY CODE YET
+Before implementing, you must provide a comprehensive strategy report titled `gemini_report.md`. This report is for Gemini's review and must cover:
+
+### 1. Technical Architecture
+- **Component Selection:** Suggest a lightweight Rich Text Editor for Streamlit (e.g., streamlit-quill, st-ace, or a custom text_area wrapper). 
+- **Requirement:** It must support basic formatting (Bold, Italic, Headers) but produce clean output for Word/InDesign.
+
+### 2. Logic & State Management
+- **The "Auto-Pour" Logic:** How will you trigger the automatic transfer of raw extraction results into the Editor state?
+- **Persistence Strategy:** Propose a method using `st.session_state` to ensure user edits are not lost if the browser refreshes.
+- **Database Integration:** How will you save "Version 1 (AI)" vs "Version 2 (Human Edited)" in the `vault.db`?
+
+### 3. UX & Workflow Optimization
+- **Split-View Design:** How will you implement the right-side panel without breaking the responsiveness of the current PDF viewer?
+- **Export Functionality:** Propose a "Copy to Clipboard" or "Clean Text Export" button that avoids formatting bloat.
+
+### 4. Zeabur Compatibility
+- Verify that your chosen technical stack is compatible with a Dockerized environment on Zeabur (Linux-based).
+
+---
+**Wait for approval of `gemini_report.md` before proceeding to code generation.**
+
+# Phase 9.1: UX Correction & Content-Type Flexibility
+
+## 🎯 Objective
+Fix "Prose-vs-Table" logic, resolve image rendering bugs, and upgrade export functionality for Word-readiness.
+
+## 🚨 Strategic Pivot: "Human-Managed Content Type"
+The current logic forces all data into a table. We must move to a hybrid editor.
+
+### 1. Hybrid Editor Logic
+- **Automatic Detection:** If the AI extraction result contains a long `text_block` or `prose` instead of a list of `line_items`, default the UI to a `st.text_area`.
+- **Human Override:** Add a `st.radio` toggle inside each card: "Mode: [📊 Table | 📝 Prose]".
+- **Prose Mode:** Show a large, height-adjustable `st.text_area`.
+- **Table Mode:** Show the existing `st.data_editor`.
+
+### 2. Image Path & UI Fixes
+- **Relative Pathing:** Fix the Page Image rendering by ensuring the path passed to `st.image` is relative to the Streamlit root or uses the raw bytes from the vault.
+- **Copy Button:** Replace the current toggle logic with a persistent "Copy-Ready" code block or a more robust clipboard trigger.
+
+### 3. Word-Ready Export (.docx)
+- **Dependency:** Add `python-docx` to `requirements.txt`.
+- **Logic:** Implement Phase 9.5 now. If "Prose Mode" is selected, export to Word as standard paragraphs. If "Table Mode" is selected, export as a native Word table.
+
+## ⛔ STOP: DO NOT CODE YET
+Update `gemini_report.md` with a "UX Flexibility Plan" detailing how you will implement the Toggle Logic and the new .docx export engine.
+
+
+# Phase 10: Final Pre-Flight Audit & GitHub Preparation
+
+## 🎯 Objective
+Perform a 360-degree check of the project directory to ensure absolute security and clean structure before the first Git commit to the new private repository.
+
+## ⛔ STOP: DO NOT PUSH YET
+You must perform the following "Body Check" and provide a confirmation report:
+
+### 1. Final Secret Sweep (The "No Leak" Rule)
+- Scan every `.py` file, especially `config.py`, `app.py`, and `core/auth/registry.py`.
+- **Requirement:** Ensure NO hardcoded sk-keys, Gemini keys, or passwords exist. Everything must be pulled from `os.environ` or `st.secrets`.
+
+### 2. .gitignore Integrity Check
+- Verify the updated `.gitignore` covers: `.env`, `vault.db`, `vault/`, `__pycache__/`, and `test_report/`.
+- **Requirement:** Confirm that `test_report/` (which contains client PDFs) is fully untracked to avoid privacy leaks.
+
+### 3. File System Sanitization
+- Identify and recommend deletion of any temporary or garbage files (e.g., `=0.3.0`, `pip-log.txt`, or local `faiss_index` leftovers).
+- **Requirement:** We want a "Lean" repository for Zeabur deployment.
+
+### 4. Dependency Validation
+- Check `requirements.txt` one last time.
+- **Requirement:** Confirm `python-docx` and `PyMuPDF` are present for the new Word export and rendering features.
+
+## 📄 Deliverable
+Produce a `final_audit_report.md`. Once approved, we will proceed with the Git initialization commands.

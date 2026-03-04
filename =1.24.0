@@ -1,6 +1,0 @@
-Collecting PyMuPDF
-  Downloading pymupdf-1.27.1-cp310-abi3-win_amd64.whl.metadata (3.4 kB)
-Downloading pymupdf-1.27.1-cp310-abi3-win_amd64.whl (19.2 MB)
-   ---------------------------------------- 19.2/19.2 MB 32.4 MB/s  0:00:00
-Installing collected packages: PyMuPDF
-Successfully installed PyMuPDF-1.27.1
